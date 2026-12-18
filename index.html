@@ -285,10 +285,15 @@ const DATA = {
     ['Delivery & Leadership','Agile, Scrum, JIRA, mentoring, delivery planning, effort estimation, scope assessment, risk management, cost analysis, technical documentation']
   ],
   projects: [
+    { name:'Change Management Tracker', org:'YWCA Calgary', desc:'A centralized Power Platform solution for planning, approving and tracking organizational and technical changes. It gives stakeholders clear visibility, reinforces accountability and strengthens risk management, so every change is implemented smoothly and documented accurately.', tech:['Power Apps','Power Automate','Power Platform','SharePoint List','Project Documentation'], outcome:'One auditable source of truth for change requests, approvals and outcomes' },
+    { name:'Teams Voice On-Call Automation', org:'YWCA Calgary', desc:'A Power Automate workflow that generates the annual on-call schedule, validates schedule changes and syncs updates to the Teams Voice auto-attendant. It improves accuracy, cuts manual effort and keeps call routing current and reliable.', tech:['Power Automate','SharePoint List','Project Documentation'], outcome:'Over 90% improvement in process reliability, notifications and efficiency' },
+    { name:'LINC Setup', org:'YWCA Calgary', desc:'A PowerShell automation that provisions and configures machines for LINC use. It standardizes setup, reduces manual work and improves consistency, so systems are ready quickly and reliably.', tech:['PowerShell','Process Automation','Project Documentation'],
+  outcome:'75% less manual effort in machine setup' },
     { name:'Gauge Test Automation Framework', org:'Exro Technologies', desc:'Modular C# test automation for .NET WPF applications integrating CodeBeamer REST APIs, Swagger validation, JSON-driven test sets, logging and dynamic reporting.', tech:['C#','.NET WPF','Gauge','CodeBeamer API','Swagger'], outcome:'93% increase in test coverage' },
     { name:'CI/CD Release Automation', org:'Exro Technologies', desc:'GitHub Actions pipelines automating builds, unit testing, releases and production deployment with Git-based source control.', tech:['GitHub Actions','Git','C#'], outcome:'83% reduction in manual release effort' },
     { name:'Microsoft 365 Automation Suite', org:'YWCA Calgary', desc:'Five production-ready solutions on Power Platform with Microsoft Graph integrations and secure Dataverse data models.', tech:['Power Apps','Power Automate','Dataverse','SharePoint','Microsoft Graph'], outcome:'55% less manual administrative effort' },
-    { name:'Enterprise Data Platform Delivery', org:'Aprimo', desc:'Full-cycle C#/.NET application delivery with SQL Server tuning, SSRS reporting, Azure deployments and improved CI/CD pipelines.', tech:['C#','.NET','SQL Server','SSRS','Azure DevOps','PowerShell'], outcome:'4+ PB supported; 50%+ higher release frequency' }
+    { name:'Enterprise Data Platform Delivery', org:'Aprimo', desc:'Full-cycle C#/.NET application delivery with SQL Server tuning, SSRS reporting, Azure deployments and improved CI/CD pipelines.', tech:['C#','.NET','SQL Server','SSRS','Azure DevOps','PowerShell'], outcome:'4+ PB supported; 50%+ higher release frequency', link:'https://mo.aprimo.com/' },
+    { name:'Emerson Guardian Support Platform', org:'Emerson Process Management', desc:'A secure customer-facing platform that gives Emerson automation customers one place to reach 24/7 product support, download software and hotfixes, and manage subscriptions and licenses. It also provides an inventory of system components, serial numbers and software versions, plus activation for AMS Device Manager.', tech:['C#','ASP.NET','SQL Server','Web Services','Software Licensing'], outcome:'A single entry point for support, licensing and lifecycle management across DeltaV, Ovation and AMS products', link:'https://guardian.emerson.com/' }
   ],
   education: [
     { degree:'Master of Science in Computer Science', school:'Mapúa University', year:2007, note:'Assessed by ICES as equivalent to a one-year Canadian Master’s degree' },
@@ -439,10 +444,11 @@ function render() {
   const pg = $('#projects-grid');
   if (pg) DATA.projects.forEach(p => pg.appendChild(el('article', card + ' flex flex-col',
     `<p class="text-xs font-semibold uppercase tracking-wider text-teal-700 dark:text-teal-400">${esc(p.org)}</p>
-     <h3 class="mt-1 text-lg font-bold text-slate-900 dark:text-white">${esc(p.name)}</h3>
-     <p class="mt-2 text-[15px] leading-relaxed">${esc(p.desc)}</p>
-     <p class="mt-3 rounded-lg bg-teal-50 px-3 py-2 text-sm font-semibold text-teal-900 dark:bg-teal-950 dark:text-teal-200">Outcome: ${esc(p.outcome)}</p>
-     <ul class="mt-3 flex flex-wrap gap-1.5">${p.tech.map(t => `<li class="rounded-md bg-slate-100 px-2 py-1 text-xs font-medium dark:bg-slate-800">${esc(t)}</li>`).join('')}</ul>`)));
+       <h3 class="mt-1 text-lg font-bold text-slate-900 dark:text-white">${esc(p.name)}</h3>
+       <p class="mt-2 text-[15px] leading-relaxed">${esc(p.desc)}</p>
+       <p class="mt-3 rounded-lg bg-teal-50 px-3 py-2 text-sm font-semibold text-teal-900 dark:bg-teal-950 dark:text-teal-200">Outcome: ${esc(p.outcome)}</p>
+       <ul class="mt-3 flex flex-wrap gap-1.5">${p.tech.map(t => `<li class="rounded-md bg-slate-100 px-2 py-1 text-xs font-medium dark:bg-slate-800">${esc(t)}       </li>`).join('')}</ul>
+       ${p.link ? `<p class="mt-4 text-sm"><a href="${esc(p.link)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold        text-teal-700 hover:underline dark:text-teal-400 ${focusRing}">Visit ${esc(p.name)} ${ICONS.ext}<span class="sr-only">(opens in new tab)</span></a></p>` : ''}`)));
 
   const ed = $('#edu-list');
   if (ed) [...DATA.education].sort((a, b) => dir * (a.year - b.year)).forEach(e => ed.appendChild(el('li', card + ' flex flex-col',
