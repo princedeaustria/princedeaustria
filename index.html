@@ -10,8 +10,12 @@
   tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['Inter','system-ui','-apple-system','Segoe UI','Roboto','sans-serif'] } } } };
 </script>
 <script>
-  try { var t = localStorage.getItem('theme');
-    if (t === 'dark' || (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+  try {
+    var t = localStorage.getItem('theme'), s = localStorage.getItem('style');
+    var sysDark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
+    var fx = s === 'futuristic';
+    if (fx) document.documentElement.classList.add('fx');
+    if (fx || t === 'dark' || (!t && sysDark)) document.documentElement.classList.add('dark');
   } catch (e) {}
 </script>
 <style>
@@ -26,6 +30,67 @@
   }
   .timeline-dot { box-shadow: 0 0 0 4px rgb(248 250 252); }
   .dark .timeline-dot { box-shadow: 0 0 0 4px rgb(2 6 23); }
+
+  /* ===== Futuristic style (html.fx; always rendered dark) ===== */
+  html.fx { color-scheme: dark; }
+  html.fx body.antialiased { background: #05070f; color: #c5d0e6; }
+  html.fx body::before {
+    content: ''; position: fixed; inset: -10%; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(48rem 32rem at 12% 0%, rgba(34,211,238,.16), transparent 62%),
+      radial-gradient(44rem 30rem at 92% 8%, rgba(139,92,246,.18), transparent 62%),
+      radial-gradient(40rem 28rem at 50% 100%, rgba(14,165,233,.10), transparent 65%),
+      linear-gradient(rgba(148,163,184,.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148,163,184,.055) 1px, transparent 1px);
+    background-size: auto, auto, auto, 56px 56px, 56px 56px;
+  }
+  html.fx ::selection { background: rgba(34,211,238,.35); color: #fff; }
+  html.fx :focus-visible { outline: 2px solid #22d3ee; outline-offset: 2px; }
+
+  /* Glass surfaces */
+  html.fx header.sticky { background: rgba(5,7,15,.72); border-color: rgba(34,211,238,.18); -webkit-backdrop-filter: blur(14px) saturate(150%); backdrop-filter: blur(14px) saturate(150%); box-shadow: 0 1px 0 rgba(34,211,238,.12), 0 8px 30px -12px rgba(0,0,0,.6); }
+  html.fx #mobile-menu { background: rgba(5,7,15,.96); border-color: rgba(34,211,238,.18); }
+  html.fx .dark\:bg-slate-900\/40 { background: rgba(8,14,32,.5); }
+  html.fx .dark\:bg-slate-900 { background: linear-gradient(160deg, rgba(20,30,58,.72), rgba(9,14,30,.78)); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+  html.fx .dark\:bg-slate-800 { background: rgba(34,211,238,.08); }
+  html.fx .dark\:bg-teal-950 { background: rgba(34,211,238,.10); }
+  html.fx .dark\:border-slate-800 { border-color: rgba(34,211,238,.16); }
+  html.fx .dark\:border-slate-700 { border-color: rgba(148,163,184,.28); }
+  html.fx .dark\:text-teal-200 { color: #a5f3fc; }
+  html.fx .dark\:text-teal-400, html.fx .dark\:text-teal-300 { color: #67e8f9; }
+
+  /* Glow on interaction */
+  html.fx .hover\:shadow-md:hover { box-shadow: 0 0 0 1px rgba(34,211,238,.4), 0 16px 48px -16px rgba(34,211,238,.45); }
+  html.fx .hover\:border-teal-600:hover { border-color: #22d3ee; }
+
+  /* Accent gradients */
+  html.fx .bg-teal-700, html.fx .dark\:bg-teal-600 { background: linear-gradient(135deg, #0891b2, #6d28d9); }
+  html.fx .hover\:bg-teal-800:hover { background: linear-gradient(135deg, #0e7490, #5b21b6); }
+  html.fx .border-teal-700, html.fx .dark\:border-teal-600 { border-color: transparent; }
+  html.fx header a[href="#contact"] { background: linear-gradient(135deg, #06b6d4, #7c3aed); color: #fff; box-shadow: 0 0 24px rgba(34,211,238,.35); }
+  html.fx #contact .bg-gradient-to-br { background: linear-gradient(135deg, #0e7490 0%, #4c1d95 58%, #0a0f24 100%); box-shadow: 0 0 0 1px rgba(103,232,249,.35), 0 30px 90px -30px rgba(34,211,238,.45); }
+  html.fx #email-cta { box-shadow: 0 0 32px rgba(103,232,249,.35); }
+
+  /* Typography */
+  html.fx #hero-title, html.fx #stats dd { background: linear-gradient(90deg, #f0f9ff 0%, #67e8f9 48%, #a78bfa 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; }
+  html.fx section h2[id$="-title"] { text-shadow: 0 0 28px rgba(34,211,238,.28); }
+  html.fx .tracking-widest, html.fx .tracking-wider { font-family: ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: .14em; }
+
+  /* Details */
+  html.fx .timeline-dot { box-shadow: 0 0 0 4px #05070f; }
+  html.fx .timeline-dot.bg-teal-600 { background: #22d3ee; box-shadow: 0 0 0 4px #05070f, 0 0 16px rgba(34,211,238,.8); }
+  html.fx .ring-slate-700 { box-shadow: 0 0 0 1px rgba(34,211,238,.35), 0 30px 80px -24px rgba(124,58,237,.55); }
+
+  /* Style toggle button (pressed state) */
+  #fx-toggle[aria-pressed="true"] { background: linear-gradient(135deg, rgba(34,211,238,.18), rgba(139,92,246,.22)); border-color: rgba(34,211,238,.6); color: #a5f3fc; box-shadow: 0 0 18px rgba(34,211,238,.35); }
+
+  /* Motion (only when the visitor hasn't asked for reduced motion) */
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes fx-drift { 0%, 100% { transform: translate3d(0,0,0) scale(1); } 50% { transform: translate3d(-2%,2%,0) scale(1.06); } }
+    @keyframes fx-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    html.fx body::before { animation: fx-drift 26s ease-in-out infinite; }
+    html.fx .ring-slate-700 { animation: fx-float 8s ease-in-out infinite; }
+  }
 </style>
 </head>
 <body class="bg-slate-50 text-slate-700 antialiased dark:bg-slate-950 dark:text-slate-300 font-sans">
@@ -49,7 +114,11 @@
     </div>
 
     <div class="flex items-center gap-2">
-      <button id="theme-toggle" type="button" class="rounded-full p-2 text-slate-600 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:text-slate-300 dark:hover:bg-slate-800" aria-label="Toggle dark mode" aria-pressed="false">
+      <button id="fx-toggle" type="button" class="inline-flex items-center gap-1.5 rounded-full border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800" aria-pressed="false" aria-label="Toggle futuristic style">
+        <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+        <span class="hidden sm:inline">Futuristic</span>
+      </button>
+      <button id="theme-toggle" type="button" class="rounded-full p-2 text-slate-600 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 disabled:cursor-not-allowed disabled:opacity-40 dark:text-slate-300 dark:hover:bg-slate-800" aria-label="Toggle dark mode" aria-pressed="false">
         <svg class="h-5 w-5 dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
         <svg class="hidden h-5 w-5 dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4l1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
       </button>
@@ -70,7 +139,7 @@
       <div class="reveal">
         <p class="text-sm font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400">Senior Software Developer · Calgary, Alberta</p>
         <h1 id="hero-title" class="mt-3 text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl lg:text-6xl">Prince Cromwell de Austria, MSc</h1>
-        <p class="mt-4 max-w-2xl text-lg font-medium leading-relaxed text-slate-600 dark:text-slate-400">C# / .NET · Full Stack Development · SQL Server / T-SQL / SSRS · Azure · CI/CD · Production Support · System Architecture · Microsoft Power Platform</p>
+        <p class="mt-4 max-w-2xl text-lg font-medium leading-relaxed text-slate-600 dark:text-slate-400">C# / .NET · Full Stack Development · SQL Server / T-SQL / SSRS · Azure · CI/CD · Production Support · System Architecture</p>
         <p class="mt-5 max-w-2xl text-lg leading-relaxed">I deliver secure, scalable enterprise applications across the full software lifecycle, from requirements and architecture to deployment and production support, backed by over 17 years of hands-on experience.</p>
         <div class="mt-8 flex flex-wrap gap-3">
           <a href="#contact" class="rounded-lg bg-teal-700 px-5 py-3 font-semibold text-white shadow-sm transition hover:bg-teal-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950">Get in touch</a>
@@ -92,7 +161,7 @@
   Stack   = [<span class="text-amber-200">"C#"</span>, <span class="text-amber-200">".NET"</span>,
              <span class="text-amber-200">"Azure"</span>, <span class="text-amber-200">"SQL Server"</span>],
   Data    = <span class="text-amber-200">"4+ PB supported"</span>,
-  Mentored = <span class="text-amber-200">"8+"</span>
+  Mentored = <span class="text-emerald-300">8</span>
 }</pre>
         </div>
       </div>
@@ -258,7 +327,7 @@ const SORT_ORDER = 'desc'; // 'asc' = oldest first, 'desc' = newest first (educa
 /* ============ DATA (edit here) ============ */
 const DATA = {
   nav: [['about','About'],['experience','Experience'],['skills','Skills'],['projects','Work'],['education','Education'],['volunteering','Volunteering'],['contact','Contact']],
-  stats: [['17+','Years of experience'],['4+ PB','Data supported'],['8+','Engineers mentored'],['80%+','Team velocity increase']],
+  stats: [['17+','Years of experience'],['4+ PB','Data supported'],['8','Engineers mentored'],['80%+','Team velocity increase']],
   strengths: ['Analytical thinking','Communication','Problem-solving','Technical leadership','Time management','Ownership','Teamwork','Willingness to learn'],
   coreStack: ['C# / .NET','Full Stack Development','SQL Server / T-SQL / SSRS','Azure','Microsoft Power Platform','CI/CD','Production Support','System Architecture'],
   pillars: [
@@ -566,14 +635,37 @@ function render() {
 
 /* ============ INTERACTIONS ============ */
 function initTheme() {
-  const btn = $('#theme-toggle'); if (!btn) return;
   const root = document.documentElement;
-  const sync = () => btn.setAttribute('aria-pressed', root.classList.contains('dark'));
-  sync();
-  btn.addEventListener('click', () => {
-    root.classList.toggle('dark'); sync();
-    try { localStorage.setItem('theme', root.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+  const themeBtn = $('#theme-toggle'), fxBtn = $('#fx-toggle');
+  const read = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const write = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+  const sysDark = !!(window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+  const saved = read('theme');
+  const state = { dark: saved ? saved === 'dark' : sysDark, fx: read('style') === 'futuristic' };
+
+  const apply = () => {
+    root.classList.toggle('fx', state.fx);
+    root.classList.toggle('dark', state.dark || state.fx);
+    if (themeBtn) {
+      themeBtn.setAttribute('aria-pressed', String(state.dark || state.fx));
+      themeBtn.disabled = state.fx;
+      themeBtn.title = state.fx ? 'The Futuristic style uses a dark palette' : '';
+    }
+    if (fxBtn) fxBtn.setAttribute('aria-pressed', String(state.fx));
+  };
+
+  if (themeBtn) themeBtn.addEventListener('click', () => {
+    if (state.fx) return;
+    state.dark = !state.dark;
+    write('theme', state.dark ? 'dark' : 'light');
+    apply();
   });
+  if (fxBtn) fxBtn.addEventListener('click', () => {
+    state.fx = !state.fx;
+    write('style', state.fx ? 'futuristic' : 'classic');
+    apply();
+  });
+  apply();
 }
 
 function initMobileMenu() {
