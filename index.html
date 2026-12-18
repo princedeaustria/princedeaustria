@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prince Cromwell de Austria, MSc | Senior Software Engineer</title>
+<meta name="description" content="Senior Software Engineer with 17 years of experience in C#/.NET, Azure, SQL Server and CI/CD. Based in Calgary, Alberta.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['Inter','system-ui','-apple-system','Segoe UI','Roboto','sans-serif'] } } } };
+</script>
+<script>
+  try { var t = localStorage.getItem('theme');
+    if (t === 'dark' || (!t && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+  } catch (e) {}
+</script>
+<style>
+  .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.is-visible { opacity: 1; transform: none; }
+  html.no-js .reveal { opacity: 1; transform: none; }
+  button[aria-expanded="true"] .chev { transform: rotate(180deg); }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto !important; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+    * { animation: none !important; transition: none !important; }
+  }
+  .timeline-dot { box-shadow: 0 0 0 4px rgb(248 250 252); }
+  .dark .timeline-dot { box-shadow: 0 0 0 4px rgb(2 6 23); }
+</style>
+</head>
+<body class="bg-slate-50 text-slate-700 antialiased dark:bg-slate-950 dark:text-slate-300 font-sans">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-teal-700 focus:px-4 focus:py-2 focus:text-white">Skip to content</a>
+
+<header class="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6" aria-label="Primary">
+    <a href="#home" class="flex items-center gap-2 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600">
+      <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-teal-700 text-white dark:bg-teal-600" aria-hidden="true">
+        <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>
+      </span>
+      <span class="text-sm font-bold tracking-tight text-slate-900 dark:text-white">Prince de Austria</span>
+    </a>
+
+    <div class="hidden items-center gap-3 lg:flex">
+      <ul id="desktop-nav" class="flex items-center gap-1 rounded-full border border-slate-200 bg-slate-100/80 p-1 dark:border-slate-800 dark:bg-slate-900"></ul>
+      <a href="#contact" class="inline-flex items-center gap-2 rounded-full bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-teal-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2 dark:bg-white dark:text-slate-900 dark:hover:bg-teal-300 dark:focus-visible:ring-offset-slate-950">
+        Let's Connect
+        <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+
+    <div class="flex items-center gap-2">
+      <button id="theme-toggle" type="button" class="rounded-full p-2 text-slate-600 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:text-slate-300 dark:hover:bg-slate-800" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg class="h-5 w-5 dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+        <svg class="hidden h-5 w-5 dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4l1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button id="menu-toggle" type="button" class="rounded-full p-2 text-slate-600 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:text-slate-300 dark:hover:bg-slate-800 lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-4 pb-4 shadow-lg dark:border-slate-800 dark:bg-slate-950 lg:hidden">
+    <ul id="mobile-nav" class="space-y-1 pt-3"></ul>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section id="home" class="mx-auto max-w-6xl px-4 pb-16 pt-16 sm:px-6 sm:pt-24" aria-labelledby="hero-title">
+    <div class="grid items-center gap-10 lg:grid-cols-[1fr_auto]">
+      <div class="reveal">
+        <p class="text-sm font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400">Senior Software Engineer · Calgary, Alberta</p>
+        <h1 id="hero-title" class="mt-3 text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl lg:text-6xl">Prince Cromwell de Austria, MSc</h1>
+        <p class="mt-4 text-lg font-medium text-slate-600 dark:text-slate-400">C# / .NET · Full Stack · SQL Server · Azure · CI/CD</p>
+        <p class="mt-5 max-w-2xl text-lg leading-relaxed">I deliver secure, scalable enterprise applications across the full software lifecycle, from requirements and architecture to deployment and production support, backed by 17 years of hands-on experience.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#contact" class="rounded-lg bg-teal-700 px-5 py-3 font-semibold text-white shadow-sm transition hover:bg-teal-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950">Get in touch</a>
+          <a href="#experience" class="rounded-lg border border-slate-300 px-5 py-3 font-semibold text-slate-800 transition hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:border-slate-700 dark:text-slate-100 dark:hover:bg-slate-800">View experience</a>
+        </div>
+      </div>
+
+      <!-- Decorative code card (content mirrors resume) -->
+      <div class="reveal hidden lg:block" aria-hidden="true">
+        <div class="w-[22rem] overflow-hidden rounded-2xl bg-slate-900 shadow-2xl ring-1 ring-slate-700">
+          <div class="flex items-center gap-2 border-b border-slate-800 px-4 py-3">
+            <span class="h-3 w-3 rounded-full bg-red-400"></span><span class="h-3 w-3 rounded-full bg-amber-300"></span><span class="h-3 w-3 rounded-full bg-emerald-400"></span>
+            <span class="ml-3 font-mono text-xs text-slate-400">Engineer.cs</span>
+          </div>
+          <pre class="overflow-hidden p-5 font-mono text-[13px] leading-6 text-slate-300"><span class="text-sky-300">public record</span> <span class="text-teal-300">Engineer</span> {
+  Name    = <span class="text-amber-200">"Prince de Austria"</span>,
+  Role    = <span class="text-amber-200">"Senior Software Engineer"</span>,
+  Years   = <span class="text-emerald-300">17</span>,
+  Stack   = [<span class="text-amber-200">"C#"</span>, <span class="text-amber-200">".NET"</span>,
+             <span class="text-amber-200">"Azure"</span>, <span class="text-amber-200">"SQL Server"</span>],
+  Data    = <span class="text-amber-200">"4+ PB supported"</span>,
+  Mentored = <span class="text-emerald-300">8</span>
+}</pre>
+        </div>
+      </div>
+    </div>
+    <dl class="reveal mt-14 grid grid-cols-2 gap-4 sm:grid-cols-4" id="stats"></dl>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="border-t border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-slate-900/40" aria-labelledby="about-title">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <h2 id="about-title" class="reveal text-3xl font-bold tracking-tight text-slate-900 dark:text-white">About</h2>
+      <div class="reveal mt-6 grid gap-8 lg:grid-cols-2">
+        <div class="space-y-4 leading-relaxed">
+          <p>Senior Software Engineer with 17 years of experience delivering enterprise applications through the full SDLC: requirements analysis, prototyping, system architecture, solution design, integration, testing, deployment, and production support.</p>
+          <p>Deep expertise in C#, .NET and API development, with secure, scalable cloud solutions on Azure. Works with Docker, CI/CD, GitHub Actions, Terraform and Tailwind CSS.</p>
+          <p>Strong record in test automation and xUnit-based practices, improving release quality, deployment reliability and engineering productivity. Led enterprise delivery supporting more than 4 petabytes of data and mentored an 8-member engineering team.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold text-slate-900 dark:text-white">Strengths</h3>
+          <ul class="mt-3 flex flex-wrap gap-2" id="strengths"></ul>
+          <h3 class="mt-6 font-semibold text-slate-900 dark:text-white">Professional interests</h3>
+          <p class="mt-2 leading-relaxed">Building financial-sector experience in capital markets, securitization and market risk management, and deepening knowledge of Google Cloud, middleware and caching.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="py-16" aria-labelledby="exp-title">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6">
+      <h2 id="exp-title" class="reveal text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Professional Experience</h2>
+      <ol id="timeline" class="mt-10 space-y-10 border-l-2 border-slate-200 pl-6 dark:border-slate-800 sm:pl-8"></ol>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="border-t border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-slate-900/40" aria-labelledby="skills-title">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <h2 id="skills-title" class="reveal text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Skills &amp; Technologies</h2>
+      <div id="skills-grid" class="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3"></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-16" aria-labelledby="proj-title">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <h2 id="proj-title" class="reveal text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Selected Work</h2>
+      <p class="reveal mt-2 max-w-2xl text-slate-600 dark:text-slate-400">Key deliverables drawn from my roles.</p>
+      <div id="projects-grid" class="mt-8 grid gap-6 md:grid-cols-2"></div>
+    </div>
+  </section>
+
+  <!-- EDUCATION & CERTIFICATIONS -->
+  <section id="education" class="border-t border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-slate-900/40" aria-labelledby="edu-title">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <h2 id="edu-title" class="reveal text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Education &amp; Certifications</h2>
+
+      <div class="mt-10">
+        <h3 class="reveal text-sm font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400">Education</h3>
+        <ul id="edu-list" class="mt-4 grid gap-5 md:grid-cols-3"></ul>
+      </div>
+
+      <div class="mt-14">
+        <div class="reveal flex flex-wrap items-center gap-3">
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white">Certifications &amp; Professional Development</h3>
+          <span id="cert-count" class="rounded-full bg-teal-50 px-3 py-1 text-xs font-semibold text-teal-900 dark:bg-teal-950 dark:text-teal-200"></span>
+        </div>
+        <p id="cert-hint" class="reveal mt-2 text-sm text-slate-600 dark:text-slate-400">Select a credential to view the verified certificate.</p>
+        <ul id="cert-list" class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOLUNTEERING -->
+  <section id="volunteering" class="py-16" aria-labelledby="vol-title">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <h2 id="vol-title" class="reveal text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Volunteering</h2>
+      <p class="reveal mt-2 max-w-2xl text-slate-600 dark:text-slate-400">Community roles in Calgary spanning science education, youth programs, social services and digital literacy.</p>
+      <div id="vol-grid" class="mt-8 grid items-start gap-6 md:grid-cols-2"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="pb-20 pt-4" aria-labelledby="contact-title">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6">
+      <div class="reveal relative overflow-hidden rounded-3xl bg-gradient-to-br from-teal-700 via-teal-800 to-slate-900 p-6 shadow-xl sm:p-10 lg:p-14">
+        <div class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-white/10 blur-2xl" aria-hidden="true"></div>
+        <div class="relative grid gap-10 lg:grid-cols-2 lg:items-center">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-widest text-teal-100">Contact</p>
+            <h2 id="contact-title" class="mt-3 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">Let's Connect</h2>
+            <p class="mt-4 max-w-md text-lg leading-relaxed text-teal-50">Open to senior software engineering opportunities and collaboration. Based in Calgary, Alberta, Canada.</p>
+            <a id="email-cta" href="mailto:prince.deaustria@gmail.com" class="mt-8 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 font-semibold text-teal-900 shadow-sm transition hover:bg-teal-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-teal-800">
+              Send an email
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+          <ul id="contact-list" class="min-w-0 space-y-3"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="border-t border-slate-200 py-8 dark:border-slate-800">
+  <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 text-sm sm:flex-row sm:px-6">
+    <p>&copy; <span id="year">2026</span> Prince Cromwell de Austria. All rights reserved.</p>
+    <a href="#home" class="rounded font-medium text-teal-700 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:text-teal-400">Back to top &uarr;</a>
+  </div>
+</footer>
+
+<button id="back-to-top" type="button" class="fixed bottom-5 right-5 z-40 hidden rounded-full bg-teal-700 p-3 text-white shadow-lg transition hover:bg-teal-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950" aria-label="Back to top">
+  <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+</button>
+
+<script>
+document.documentElement.classList.remove('no-js');
+
+/* ============ SETTINGS ============ */
+const SORT_ORDER = 'desc'; // 'asc' = oldest first, 'desc' = newest first (education & certifications)
+
+/* ============ DATA (edit here) ============ */
+const DATA = {
+  nav: [['about','About'],['experience','Experience'],['skills','Skills'],['projects','Work'],['education','Education'],['volunteering','Volunteering'],['contact','Contact']],
+  stats: [['17+','Years of experience'],['4+ PB','Data supported'],['8','Engineers mentored'],['80%+','Team velocity increase']],
+  strengths: ['Analytical thinking','Communication','Problem-solving','Technical leadership','Time management','Ownership','Teamwork','Willingness to learn'],
+  experience: [
+    { role:'Data Annotation Specialist, Software Engineering', company:'Cohere', loc:'Calgary, Alberta, Canada', dates:'Aug 2026 – Present', bullets:[
+      'Evaluate AI-generated code, debugging responses and codebase analyses to identify programming errors, reliability risks and improvement opportunities.',
+      'Assess agent execution trajectories and multi-step software engineering workflows, documenting strengths, limitations and recommendations.',
+      'Review machine-generated and human-authored engineering content for technical accuracy, clarity and consistency.']},
+    { role:'Software Development Project Manager', company:'MCK Consulting Canada', loc:'Calgary, Alberta, Canada', dates:'Jul 2025 – Present', bullets:[
+      'Manage technical priorities and enhancements across 8 client websites, supporting functionality, maintainability and UI/UX improvements.',
+      'Translate business requirements and client goals into practical development priorities.',
+      'Coordinate requirements, implementation priorities and delivery across 8 concurrent web initiatives.']},
+    { role:'Application Developer', company:'YWCA Calgary', loc:'Calgary, Alberta, Canada', dates:'Jun 2026 – Aug 2026', bullets:[
+      'Delivered 5 production-ready solutions across Power Apps, Power Automate, Dataverse, SharePoint and Microsoft 365.',
+      'Reduced manual administrative effort by 55% through workflow automation and standardized application lifecycle practices.',
+      'Built integrations with C#, .NET, JavaScript, TypeScript and SQL Server, connecting Microsoft 365 via Microsoft Graph, REST APIs and custom connectors.',
+      'Designed Dataverse data models, business rules, security roles and permissions for controlled access.']},
+    { role:'Machine Learning Annotator', company:'Invisible Technologies', loc:'Calgary, Alberta, Canada', dates:'Jul 2025 – Sep 2026', bullets:[
+      'Tested and validated AI model outputs for accuracy, errors, bias and alignment with privacy, security and regulatory requirements.',
+      'Documented structured quality findings and recommendations to strengthen AI-enabled workflows.',
+      'Translated evaluation results into actionable feedback for model teams and stakeholders.']},
+    { role:'Software Developer, C#', company:'Exro Technologies', loc:'Calgary, Alberta, Canada', dates:'May 2023 – Nov 2024', bullets:[
+      'Designed Gauge-based automated testing frameworks for .NET WPF applications, increasing test coverage by 93%.',
+      'Architected a modular C# test automation solution integrating CodeBeamer REST APIs, Swagger validation, JSON-driven test sets, logging and dynamic reporting.',
+      'Built and maintained GitHub Actions CI/CD pipelines for builds, unit testing, releases and production deployment.',
+      'Reduced manual release effort by 83% through standardized build automation and Git-based workflows.',
+      'Owned test automation architecture from design through maintenance, including controlled deployments, secure versioning and environment backups.']},
+    { role:'Software Developer', company:'Arcurve', loc:'Calgary, Alberta, Canada', dates:'Jan 2023 – Mar 2023', bullets:[
+      'Delivered full stack development with C#/.NET, JavaScript, HTML, CSS and SQL in an agile environment.',
+      'Cut average issue resolution time by more than 50% while improving performance and reliability.',
+      'Collaborated in 8-member cross-functional teams to ship production-ready features, enhancements and defect fixes.']},
+    { role:'Senior Software Developer', company:'Aprimo', loc:'Taguig City, Metro Manila, Philippines', dates:'Apr 2013 – Sep 2022', bullets:[
+      'Led full-cycle C#/.NET enterprise solution development supporting more than 4 petabytes of data, from requirements to post-production support.',
+      'Increased release frequency by more than 50% by improving CI/CD pipelines with PowerShell and Azure DevOps.',
+      'Mentored an 8-member engineering team, increasing team velocity by more than 80%.',
+      'Developed T-SQL queries and stored procedures, tuned SQL Server queries and built SSRS reports.',
+      'Executed Azure deployments; supported production through state-of-health monitoring, incident management and monthly SLA ownership.',
+      'Conducted peer code reviews and applied secure coding practices to prevent common vulnerabilities.',
+      'Contributed to effort estimation, scope assessment, risk management and cost analysis.']},
+    { role:'Application Development and Support Manager', company:'Select Bytes', loc:'Makati City, Metro Manila, Philippines', dates:'Aug 2011 – Feb 2013', bullets:[
+      'Directed end-to-end software development and support across multiple projects.',
+      'Led a 10-member cross-functional team spanning engineering, infrastructure and security, improving delivery timelines and system reliability.',
+      'Translated complex business requirements into technical solutions, user stories and development priorities.',
+      'Owned delivery governance across engineering, infrastructure and security workstreams.']},
+    { role:'Senior Software Developer', company:'MRM Worldwide', loc:'Makati City, Metro Manila, Philippines', dates:'Nov 2010 – Jul 2011', bullets:[
+      'Designed, developed and deployed full-stack web features for multiple client projects and campaigns.',
+      'Improved application performance, scalability and user experience.',
+      'Coordinated issue escalation and stakeholder communication to keep milestones on track.']},
+    { role:'Senior Software Developer', company:'Global One', loc:'Makati City, Metro Manila, Philippines', dates:'Mar 2009 – Jun 2010', bullets:[
+      'Led R&D in Salesforce and Force.com, including custom web applications built with Force.com Sites.',
+      'Provided technical pre-sales support that contributed to a 30%+ improvement in project win rates.',
+      'Established reusable development practices and internal standards across client engagements.']},
+    { role:'Senior Software Developer', company:'Emerson Process Management', loc:'Ortigas City, Metro Manila, Philippines', dates:'Apr 2004 – Feb 2009', bullets:[
+      'Developed and deployed maintainable, standards-compliant software across 5 major product releases or modules.',
+      'Influenced feature prioritization and release roadmaps with data-driven feedback on usability, performance and functionality.',
+      'Collaborated with multiple engineering teams to align delivery with internal best practices and industry standards.']}
+  ],
+  skills: [
+    ['Software Engineering','C#, .NET, .NET Core, ASP.NET, ASP.NET legacy, full-stack development, enterprise applications, reusable components, software design'],
+    ['Architecture & Integration','Solutions architecture, requirements gathering, design patterns, systems integration, REST APIs, web services, Microsoft Graph, custom connectors, JSON, XML, Swagger validation'],
+    ['Web & UI/UX','HTML5, CSS, JavaScript, TypeScript, jQuery, Angular, Tailwind, responsive web applications, usability improvements'],
+    ['Data & Analytics','Microsoft SQL Server, T-SQL, stored procedures, query tuning, SSRS, SSIS, data warehouse, Entity Framework, relational data modeling'],
+    ['Cloud & DevOps','Azure, hybrid cloud, Docker, Kubernetes, CI/CD pipelines, GitHub Actions, Azure DevOps, GitLab, PowerShell, release management'],
+    ['AI & Automation','AI-enabled workflows, AI model output evaluation, Power Apps, Power Automate, Dataverse, SharePoint, Microsoft 365'],
+    ['Testing, Security & Quality','Unit, integration and end-to-end testing, Gauge, Selenium, secure coding, vulnerability prevention, security roles, peer code reviews'],
+    ['Production Operations','Production deployment, post-production support, state-of-health monitoring, incident management, SLA ownership, troubleshooting'],
+    ['Delivery & Leadership','Agile, Scrum, JIRA, mentoring, delivery planning, effort estimation, scope assessment, risk management, cost analysis, technical documentation']
+  ],
+  projects: [
+    { name:'Gauge Test Automation Framework', org:'Exro Technologies', desc:'Modular C# test automation for .NET WPF applications integrating CodeBeamer REST APIs, Swagger validation, JSON-driven test sets, logging and dynamic reporting.', tech:['C#','.NET WPF','Gauge','CodeBeamer API','Swagger'], outcome:'93% increase in test coverage' },
+    { name:'CI/CD Release Automation', org:'Exro Technologies', desc:'GitHub Actions pipelines automating builds, unit testing, releases and production deployment with Git-based source control.', tech:['GitHub Actions','Git','C#'], outcome:'83% reduction in manual release effort' },
+    { name:'Microsoft 365 Automation Suite', org:'YWCA Calgary', desc:'Five production-ready solutions on Power Platform with Microsoft Graph integrations and secure Dataverse data models.', tech:['Power Apps','Power Automate','Dataverse','SharePoint','Microsoft Graph'], outcome:'55% less manual administrative effort' },
+    { name:'Enterprise Data Platform Delivery', org:'Aprimo', desc:'Full-cycle C#/.NET application delivery with SQL Server tuning, SSRS reporting, Azure deployments and improved CI/CD pipelines.', tech:['C#','.NET','SQL Server','SSRS','Azure DevOps','PowerShell'], outcome:'4+ PB supported; 50%+ higher release frequency' }
+  ],
+  education: [
+    { degree:'Master of Science in Computer Science', school:'Mapúa University', year:2007, note:'Assessed by ICES as equivalent to a one-year Canadian Master’s degree' },
+    { degree:'Bachelor of Science in Electronics and Communications Engineering', school:'Adamson University', year:2003, note:'Graduated Cum Laude' },
+    { degree:'Information Technology Fundamentals Certificate', school:'Southern Alberta Institute of Technology (SAIT)', year:2026, note:'' }
+  ],
+  certs: [
+    ['Data Visualization with Tableau Specialization','Dec 2026','https://www.coursera.org/account/accomplishments/specialization/DW9RC1JLPEF0'],
+    ['Google AI Professional Certificate','Dec 2026','https://www.coursera.org/account/accomplishments/specialization/HSAAQXULAMH2'],
+    ['Google Business Intelligence Professional Certificate','Nov 2026','https://www.coursera.org/account/accomplishments/professional-cert/certificate/4FVWP4SXCKA4'],
+    ['Google Project Management Professional Certificate','Nov 2026','https://www.coursera.org/account/accomplishments/specialization/05RZVSQRERYF'],
+    ['Intermediate First Aid and CPR C/AED','Oct 2026','https://myrc.redcross.ca/File/download.aspx?Entity=crc_participantcertificate&Attribute=crc_pcertificatwall&Id=a35b2c38-3ad9-f111-84e8-3833c5f9382b'],
+    ['Google IT Automation with Python Professional Certificate','Nov 2026','https://www.coursera.org/account/accomplishments/specialization/SU5QK8JTWXNI'],
+    ['IBM Data Analyst Professional Certificate','Oct 2026','https://www.coursera.org/account/accomplishments/specialization/FXKF1Q49WQVT'],
+    ['Microsoft Certified: Power Platform Fundamentals','Oct 2026','https://learn.microsoft.com/en-us/users/princedeaustria/credentials/97be2266dedc0838'],
+    ['Google Prompting Essentials Specialization','Oct 2026','https://www.coursera.org/account/accomplishments/specialization/MSLT51VG8345'],
+    ['Crash Course on Python','Sep 2026','https://www.coursera.org/account/accomplishments/records/C3DTSSMD9PPT'],
+    ['Agile Project Management','May 2026','https://www.credly.com/badges/bd583d58-e734-4aad-a974-bbe6df650b11/linked_in_profile'],
+    ['Digital Solutioning','May 2026','https://www.credly.com/badges/a6e82a15-1c8f-42a9-bcec-e02099f3f51a/linked_in_profile'],
+    ['Python and Data Analytics','May 2026','https://www.credly.com/badges/cae33ebd-68cc-460b-afee-7980a81386fd/linked_in_profile'],
+    ['Programming with Python','May 2026','https://www.credly.com/badges/5d713dc6-dd97-4b34-bd3d-537efe43d075/linked_in_profile'],
+    ['Search Engine Optimization Professional Certificate','Apr 2026','https://www.linkedin.com/learning/certificates/da7405b66bda596f253394818c21ef66a4678ea49ad60741899013991c377e35/'],
+    ['Atlassian Agile Project Management Professional Certificate','Mar 2026','https://www.linkedin.com/learning/certificates/d04124eb1c2c9b4fce06539982f789e13b9ac35e888e207f0b616ed1b5820cb8/'],
+    ['Microsoft Security Essentials Professional Certificate','Jan 2026','https://www.linkedin.com/learning/certificates/e10aeaf3f13fa77d9d3d4450ab861f30d53fffa8e08552c0ee1461de34d98bb6'],
+    ['Microsoft Azure AI Essentials Professional Certificate','Jan 2026','https://www.linkedin.com/learning/certificates/e05cee756f41462ffafb28956ec69b83b403a5ca1c4562da8ff21314ad3ddb2f']
+  ],
+  volunteering: [
+    { role:'Team Leader / Community Development Volunteer', org:'TELUS Spark Science Centre', start:'2025-11', end:null, cause:'Science and Technology', bullets:[
+      'Support the organization’s mission by assisting staff with day-to-day tasks and special activities.',
+      'Work within established policies and procedures.',
+      'Help set up, run, and clean-up activities, events, or programs.',
+      'Assist participants with tasks, answer simple questions, and encourage engagement.',
+      'Monitor spaces to ensure they remain tidy, safe, and ready for use.',
+      'Communicate clearly and respectfully with staff, other volunteers, and the public.',
+      'Collaborate with team members to complete shared tasks and solve minor issues.',
+      'Report concerns, incidents, or problems to the appropriate staff member promptly.',
+      'Follow health and safety guidelines, including any emergency or incident-reporting procedures.',
+      'Maintain confidentiality and respect for participants, clients, and organizational information.',
+      'Complete any required orientation, training sessions, and meetings.',
+      'Accurately record volunteer hours, tasks, or feedback forms when requested.',
+      'Offer suggestions for improving programs or services, when appropriate, to help the organization grow.']},
+    { role:'Outreach/Youth Program Volunteer', org:'YMCA Calgary', start:'2026-01', end:null, cause:'Children', bullets:[
+      'Support YMCA staff with program delivery in areas such as fitness, youth programs, childcare, or special events.',
+      'Engage participants in positive, inclusive ways that reflect YMCA values (Caring, Honesty, Respect, Responsibility, and Inclusiveness).',
+      'Help set up and take down equipment, materials, or supplies for classes, events, and programs.',
+      'Ensure safety and cleanliness in activity areas.',
+      'Provide information and friendly assistance to members, guests, and participants.',
+      'Represent the YMCA professionally and uphold its mission and community standards.']},
+    { role:'Client Experience Volunteer', org:'Calgary Food Bank', start:'2026-02', end:null, cause:'Social Services', bullets:[
+      'Stock shelves, receive goods from deliveries, and assist clients during checkout.',
+      'Ensure clients receive goods in good quality.',
+      'Discard all food items that are unfit to eat.',
+      'Leave a tidy work area at the end of the shift.',
+      'Support training of new volunteers by providing assistance, answering questions, and acting as a mentor.',
+      'Provide feedback and input about Calgary Food Bank procedures, including forwarding client feedback.']},
+    { role:'Tech Mentor', org:'Calgary Public Library', start:'2026-09', end:null, cause:'Science and Technology', bullets:[
+      'Support community members in learning to use smartphones, tablets, and laptops.',
+      'Provide basic computer and software troubleshooting assistance.',
+      'Help participants build digital literacy skills, including internet browsing, email communication, and video conferencing platforms such as Zoom.',
+      'Assist seniors, job seekers, and newcomers to Canada in developing confidence and independence with technology.']}
+  ],
+  contact: [
+    ['Email','prince.deaustria@gmail.com','mailto:prince.deaustria@gmail.com','mail'],
+    ['LinkedIn','linkedin.com/in/princedeaustria','https://www.linkedin.com/in/princedeaustria','linkedin'],
+    ['GitHub','github.com/princedeaustria','https://github.com/princedeaustria','github']
+  ]
+};
+
+/* ============ HELPERS ============ */
+const $ = (s, r = document) => r.querySelector(s);
+const el = (tag, cls = '', html = '') => { const e = document.createElement(tag); if (cls) e.className = cls; if (html) e.innerHTML = html; return e; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const card = 'reveal rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:shadow-md dark:border-slate-800 dark:bg-slate-900';
+const focusRing = 'focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600';
+const fmtLoc = loc => /canada/i.test(loc) ? loc : loc.split(',').pop().trim();
+const reduceMotion = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const parseYM = s => { const [y, m] = s.split('-').map(Number); return { y, m: m - 1 }; };
+const fmtYM = s => { const p = parseYM(s); return `${MONTHS[p.m]} ${p.y}`; };
+function monthsSpan(startYM, endYM, now = new Date()) {
+  const s = parseYM(startYM);
+  const e = endYM ? parseYM(endYM) : { y: now.getFullYear(), m: now.getMonth() };
+  return Math.max(1, (e.y - s.y) * 12 + (e.m - s.m) + 1); // inclusive of start and end month
+}
+function fmtDuration(n) {
+  const y = Math.floor(n / 12), m = n % 12, parts = [];
+  if (y) parts.push(`${y} ${y === 1 ? 'yr' : 'yrs'}`);
+  if (m) parts.push(`${m} ${m === 1 ? 'mo' : 'mos'}`);
+  return parts.join(' ');
+}
+const certKey = d => { const [mon, yr] = d.split(' '); return Number(yr) * 12 + MONTHS.indexOf(mon); };
+const dir = SORT_ORDER === 'desc' ? -1 : 1;
+
+const ICONS = {
+  cap: '<svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3L2 8l10 5 10-5-10-5zM6 10.5V15c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg>',
+  badge: '<svg class="h-5 w-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path stroke-linecap="round" stroke-linejoin="round" d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5"/></svg>',
+  ext: '<svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></svg>',
+  heart: '<svg class="h-5 w-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg>',
+  chev: '<svg class="chev h-4 w-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>',
+  arrow: '<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  mail: '<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6"/></svg>',
+  linkedin: '<svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>',
+  github: '<svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>'
+};
+
+/* Nav link styling (swapped by the scroll-spy) */
+const NAV_INACTIVE = ['text-slate-600','hover:bg-white','hover:text-slate-900','dark:text-slate-300','dark:hover:bg-slate-800','dark:hover:text-white'];
+const NAV_ACTIVE = ['bg-teal-700','text-white','shadow-sm','dark:bg-teal-600'];
+const NAV_BASE = { desktop: 'nav-link rounded-full px-3.5 py-1.5 text-sm font-medium transition ', mobile: 'nav-link block rounded-xl px-4 py-3 text-base font-medium transition ' };
+
+/* ============ RENDER ============ */
+function render() {
+  [['#desktop-nav','desktop'],['#mobile-nav','mobile']].forEach(([sel, kind]) => {
+    const ul = $(sel); if (!ul) return;
+    DATA.nav.forEach(([id, label]) => {
+      if (kind === 'desktop' && id === 'contact') return; // Contact is the header CTA on desktop
+      const li = el('li');
+      li.innerHTML = `<a href="#${id}" class="${NAV_BASE[kind]}${NAV_INACTIVE.join(' ')} ${focusRing}" data-target="${id}">${esc(label)}</a>`;
+      ul.appendChild(li);
+    });
+  });
+
+  const stats = $('#stats');
+  if (stats) DATA.stats.forEach(([v, l]) => stats.appendChild(el('div', 'rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900', `<dt class="text-sm text-slate-600 dark:text-slate-400 order-2">${esc(l)}</dt><dd class="text-2xl font-extrabold text-teal-700 dark:text-teal-400">${esc(v)}</dd>`)));
+  const st = $('#strengths');
+  if (st) DATA.strengths.forEach(s => st.appendChild(el('li', 'rounded-full bg-teal-50 px-3 py-1 text-sm font-medium text-teal-900 dark:bg-teal-950 dark:text-teal-200', esc(s))));
+
+  const tl = $('#timeline');
+  if (tl) DATA.experience.forEach(j => {
+    const li = el('li', 'reveal relative');
+    li.innerHTML = `<span class="timeline-dot absolute -left-[33px] top-2 h-3 w-3 rounded-full bg-teal-600 sm:-left-[41px]" aria-hidden="true"></span>
+      <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <div class="flex flex-wrap items-baseline justify-between gap-x-4">
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white">${esc(j.role)}</h3>
+          <p class="text-sm font-medium text-teal-700 dark:text-teal-400">${esc(j.dates)}</p>
+        </div>
+        <p class="mt-1 text-sm text-slate-600 dark:text-slate-400"><span class="font-semibold text-slate-800 dark:text-slate-200">${esc(j.company)}</span> · ${esc(fmtLoc(j.loc))}</p>
+        <ul class="mt-4 list-disc space-y-2 pl-5 text-[15px] leading-relaxed marker:text-teal-600">${j.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>
+      </div>`;
+    tl.appendChild(li);
+  });
+
+  const sg = $('#skills-grid');
+  if (sg) DATA.skills.forEach(([t, items]) => sg.appendChild(el('article', card,
+    `<h3 class="font-semibold text-slate-900 dark:text-white">${esc(t)}</h3><ul class="mt-3 flex flex-wrap gap-1.5">${items.split(', ').map(i => `<li class="rounded-md bg-slate-100 px-2 py-1 text-xs font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-200">${esc(i)}</li>`).join('')}</ul>`)));
+
+  const pg = $('#projects-grid');
+  if (pg) DATA.projects.forEach(p => pg.appendChild(el('article', card + ' flex flex-col',
+    `<p class="text-xs font-semibold uppercase tracking-wider text-teal-700 dark:text-teal-400">${esc(p.org)}</p>
+     <h3 class="mt-1 text-lg font-bold text-slate-900 dark:text-white">${esc(p.name)}</h3>
+     <p class="mt-2 text-[15px] leading-relaxed">${esc(p.desc)}</p>
+     <p class="mt-3 rounded-lg bg-teal-50 px-3 py-2 text-sm font-semibold text-teal-900 dark:bg-teal-950 dark:text-teal-200">Outcome: ${esc(p.outcome)}</p>
+     <ul class="mt-3 flex flex-wrap gap-1.5">${p.tech.map(t => `<li class="rounded-md bg-slate-100 px-2 py-1 text-xs font-medium dark:bg-slate-800">${esc(t)}</li>`).join('')}</ul>`)));
+
+  const ed = $('#edu-list');
+  if (ed) [...DATA.education].sort((a, b) => dir * (a.year - b.year)).forEach(e => ed.appendChild(el('li', card + ' flex flex-col',
+    `<div class="flex items-start justify-between gap-3">
+       <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-teal-50 text-teal-700 dark:bg-teal-950 dark:text-teal-300">${ICONS.cap}</span>
+       <span class="rounded-full border border-slate-200 px-3 py-1 text-xs font-semibold text-slate-700 dark:border-slate-700 dark:text-slate-300">${esc(e.year)}</span>
+     </div>
+     <h4 class="mt-4 font-bold leading-snug text-slate-900 dark:text-white">${esc(e.degree)}</h4>
+     <p class="mt-1 text-sm font-medium text-teal-700 dark:text-teal-400">${esc(e.school)}</p>
+     ${e.note ? `<p class="mt-2 text-sm text-slate-600 dark:text-slate-400">${esc(e.note)}</p>` : ''}`)));
+
+  const cl = $('#cert-list');
+  if (cl) [...DATA.certs].sort((a, b) => dir * (certKey(a[1]) - certKey(b[1]))).forEach(([n, d, url]) => {
+    const inner = `<span class="mt-0.5 text-teal-700 dark:text-teal-400">${ICONS.badge}</span>
+      <span class="min-w-0 flex-1">
+        <span class="block text-sm font-semibold leading-snug text-slate-900 dark:text-white">${esc(n)}</span>
+        ${d ? `<span class="mt-1 inline-block rounded-md bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300">${esc(d)}</span>` : ''}
+      </span>`;
+    const li = el('li', 'reveal');
+    li.innerHTML = url
+      ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" class="group flex h-full items-start gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-teal-600 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 ${focusRing}">${inner}<span class="mt-0.5 text-slate-400 transition group-hover:text-teal-700 dark:group-hover:text-teal-400">${ICONS.ext}</span><span class="sr-only">(view certificate, opens in new tab)</span></a>`
+      : `<div class="flex h-full items-start gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">${inner}</div>`;
+    cl.appendChild(li);
+  });
+  const cc = $('#cert-count'); if (cc) cc.textContent = DATA.certs.length + ' credentials';
+  const ch = $('#cert-hint');
+  if (ch) ch.textContent = 'Listed ' + (dir === 1 ? 'oldest to newest' : 'newest to oldest') + '. Select a credential to view the verified certificate.';
+
+  const vg = $('#vol-grid');
+  if (vg) DATA.volunteering.forEach((v, idx) => {
+    const LIMIT = 4;
+    const shown = v.bullets.slice(0, LIMIT), rest = v.bullets.slice(LIMIT);
+    const list = arr => arr.map(b => `<li>${esc(b)}</li>`).join('');
+    const range = `${fmtYM(v.start)} – ${v.end ? fmtYM(v.end) : 'Present'}`;
+    const dur = fmtDuration(monthsSpan(v.start, v.end));
+    const panelId = `vol-more-${idx}`;
+    const art = el('article', card + ' scroll-mt-24',
+      `<div class="flex items-start gap-3">
+         <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-700 dark:bg-teal-950 dark:text-teal-300">${ICONS.heart}</span>
+         <div class="min-w-0">
+           <h3 class="font-bold leading-snug text-slate-900 dark:text-white">${esc(v.role)}</h3>
+           <p class="text-sm font-semibold text-teal-700 dark:text-teal-400">${esc(v.org)}</p>
+         </div>
+       </div>
+       <div class="mt-3 flex flex-wrap items-center gap-2 text-xs">
+         <span class="rounded-md bg-slate-100 px-2 py-1 font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300">${esc(range)} · ${esc(dur)}</span>
+         <span class="rounded-md bg-teal-50 px-2 py-1 font-medium text-teal-900 dark:bg-teal-950 dark:text-teal-200">${esc(v.cause)}</span>
+       </div>
+       <ul class="mt-4 list-disc space-y-1.5 pl-5 text-[15px] leading-relaxed marker:text-teal-600">${list(shown)}</ul>
+       ${rest.length ? `
+       <div id="${panelId}" hidden>
+         <ul class="mt-1.5 list-disc space-y-1.5 pl-5 text-[15px] leading-relaxed marker:text-teal-600">${list(rest)}</ul>
+       </div>
+       <button type="button" data-toggle="${panelId}" data-count="${rest.length}" aria-expanded="false" aria-controls="${panelId}" class="mt-4 inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl border border-teal-200 bg-teal-50 px-4 py-2 text-sm font-semibold text-teal-900 transition hover:bg-teal-100 dark:border-teal-900 dark:bg-teal-950 dark:text-teal-200 dark:hover:bg-teal-900 ${focusRing}">
+         <span data-label>Show ${rest.length} more responsibilities</span>${ICONS.chev}
+       </button>` : ''}`);
+    vg.appendChild(art);
+  });
+
+  const ct = $('#contact-list');
+  if (ct) DATA.contact.forEach(([l, v, h, icon]) => {
+    const ext = h.startsWith('http');
+    ct.appendChild(el('li', '', `<a href="${esc(h)}" ${ext ? 'target="_blank" rel="noopener noreferrer"' : ''} class="group flex items-center gap-4 rounded-2xl border border-white/20 bg-white/10 px-4 py-4 backdrop-blur transition hover:border-white/40 hover:bg-white/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-white sm:px-5">
+        <span class="hidden h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white text-teal-800 sm:flex">${ICONS[icon] || ''}</span>
+        <span class="min-w-0 flex-1">
+          <span class="block text-xs font-semibold uppercase tracking-wider text-teal-100">${esc(l)}</span>
+          <span class="block overflow-x-auto whitespace-nowrap text-[13px] font-semibold text-white sm:text-base">${esc(v)}</span>
+        </span>
+        <span class="hidden text-teal-100 transition group-hover:translate-x-1 group-hover:text-white sm:block">${ICONS.arrow}</span>
+        ${ext ? '<span class="sr-only">(opens in new tab)</span>' : ''}</a>`));
+  });
+  const y = $('#year'); if (y) y.textContent = new Date().getFullYear();
+}
+
+/* ============ INTERACTIONS ============ */
+function initTheme() {
+  const btn = $('#theme-toggle'); if (!btn) return;
+  const root = document.documentElement;
+  const sync = () => btn.setAttribute('aria-pressed', root.classList.contains('dark'));
+  sync();
+  btn.addEventListener('click', () => {
+    root.classList.toggle('dark'); sync();
+    try { localStorage.setItem('theme', root.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+  });
+}
+
+function initMobileMenu() {
+  const btn = $('#menu-toggle'), menu = $('#mobile-menu'); if (!btn || !menu) return;
+  const set = open => { menu.classList.toggle('hidden', !open); btn.setAttribute('aria-expanded', open); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); };
+  btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') { set(false); btn.focus(); } });
+  window.matchMedia && matchMedia('(min-width: 1024px)').addEventListener?.('change', e => { if (e.matches) set(false); });
+}
+
+function initScrollSpy() {
+  const links = [...document.querySelectorAll('.nav-link')];
+  const sections = DATA.nav.map(([id]) => document.getElementById(id)).filter(Boolean);
+  if (!links.length || !sections.length) return;
+  const setActive = id => links.forEach(a => {
+    const on = a.dataset.target === id;
+    NAV_INACTIVE.forEach(c => a.classList.toggle(c, !on));
+    NAV_ACTIVE.forEach(c => a.classList.toggle(c, on));
+    on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
+  });
+  const onScroll = () => {
+    const pos = window.scrollY + 120; let cur = '';
+    sections.forEach(s => { if (s.offsetTop <= pos) cur = s.id; });
+    if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 4) cur = sections[sections.length - 1].id;
+    setActive(cur);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+}
+
+function initVolunteerToggles() {
+  const grid = $('#vol-grid'); if (!grid) return;
+  grid.addEventListener('click', e => {
+    const btn = e.target.closest('button[data-toggle]'); if (!btn) return;
+    const panel = document.getElementById(btn.dataset.toggle); if (!panel) return;
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    panel.hidden = !open;
+    btn.setAttribute('aria-expanded', String(open));
+    const label = btn.querySelector('[data-label]');
+    if (label) label.textContent = open ? 'Show less' : `Show ${btn.dataset.count} more responsibilities`;
+    if (!open) {
+      const art = btn.closest('article');
+      if (art && art.getBoundingClientRect().top < 80) art.scrollIntoView({ block: 'start', behavior: reduceMotion() ? 'auto' : 'smooth' });
+    }
+  });
+}
+
+function initReveal() {
+  const items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) { items.forEach(i => i.classList.add('is-visible')); return; }
+  const io = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); } }), { threshold: 0.08 });
+  items.forEach(i => io.observe(i));
+}
+
+function initBackToTop() {
+  const btn = $('#back-to-top'); if (!btn) return;
+  const toggle = () => btn.classList.toggle('hidden', window.scrollY < 600);
+  window.addEventListener('scroll', toggle, { passive: true }); toggle();
+  btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduceMotion() ? 'auto' : 'smooth' }));
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  render(); initTheme(); initMobileMenu(); initScrollSpy(); initVolunteerToggles(); initReveal(); initBackToTop();
+});
+</script>
+</body>
+</html>
