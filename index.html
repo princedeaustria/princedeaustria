@@ -104,17 +104,25 @@
   <section id="about" class="border-t border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-slate-900/40" aria-labelledby="about-title">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
       <h2 id="about-title" class="reveal text-3xl font-bold tracking-tight text-slate-900 dark:text-white">About</h2>
-      <div class="reveal mt-6 grid gap-8 lg:grid-cols-2">
-        <div class="space-y-4 leading-relaxed">
-          <p>Senior Software Engineer with 17 years of experience delivering enterprise applications through the full SDLC: requirements analysis, prototyping, system architecture, solution design, integration, testing, deployment, and production support.</p>
+      <p class="reveal mt-4 max-w-3xl text-xl leading-relaxed text-slate-800 dark:text-slate-200">Senior Software Engineer with 17 years of experience delivering secure, scalable enterprise applications across the full software lifecycle.</p>
+
+      <div id="pillars" class="mt-8 grid gap-5 md:grid-cols-3"></div>
+
+      <div class="mt-10 grid gap-10 lg:grid-cols-[1.3fr_1fr]">
+        <div class="reveal space-y-4 leading-relaxed">
+          <p>Experienced in requirements analysis, prototyping, system architecture, solution design, integration, testing, deployment, and production support.</p>
           <p>Deep expertise in C#, .NET and API development, with secure, scalable cloud solutions on Azure. Works with Docker, CI/CD, GitHub Actions, Terraform and Tailwind CSS.</p>
           <p>Strong record in test automation and xUnit-based practices, improving release quality, deployment reliability and engineering productivity. Led enterprise delivery supporting more than 4 petabytes of data and mentored an 8-member engineering team.</p>
+          <h3 class="pt-2 font-semibold text-slate-900 dark:text-white">Professional interests</h3>
+          <p>Building financial-sector experience in capital markets, securitization and market risk management, and deepening knowledge of Google Cloud, middleware and caching.</p>
         </div>
-        <div>
-          <h3 class="font-semibold text-slate-900 dark:text-white">Strengths</h3>
+        <div class="reveal">
+          <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 dark:border-slate-800 dark:bg-slate-900">
+            <h3 class="font-semibold text-slate-900 dark:text-white">At a glance</h3>
+            <dl id="glance" class="mt-2 divide-y divide-slate-200 dark:divide-slate-800"></dl>
+          </div>
+          <h3 class="mt-6 font-semibold text-slate-900 dark:text-white">Strengths</h3>
           <ul class="mt-3 flex flex-wrap gap-2" id="strengths"></ul>
-          <h3 class="mt-6 font-semibold text-slate-900 dark:text-white">Professional interests</h3>
-          <p class="mt-2 leading-relaxed">Building financial-sector experience in capital markets, securitization and market risk management, and deepening knowledge of Google Cloud, middleware and caching.</p>
         </div>
       </div>
     </div>
@@ -123,8 +131,16 @@
   <!-- EXPERIENCE -->
   <section id="experience" class="py-16" aria-labelledby="exp-title">
     <div class="mx-auto max-w-4xl px-4 sm:px-6">
-      <h2 id="exp-title" class="reveal text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Professional Experience</h2>
-      <ol id="timeline" class="mt-10 space-y-10 border-l-2 border-slate-200 pl-6 dark:border-slate-800 sm:pl-8"></ol>
+      <div class="reveal flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h2 id="exp-title" class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Professional Experience</h2>
+          <p id="exp-summary" class="mt-2 text-slate-600 dark:text-slate-400"></p>
+        </div>
+        <button id="exp-expand" type="button" class="rounded-full border border-slate-300 px-4 py-2 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 disabled:opacity-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800">Expand all</button>
+      </div>
+      <div id="exp-filters" role="group" aria-label="Filter roles" class="reveal mt-6 flex flex-wrap gap-2"></div>
+      <p id="exp-status" class="mt-3 text-sm text-slate-600 dark:text-slate-400" aria-live="polite"></p>
+      <ol id="timeline" class="mt-8 space-y-10 border-l-2 border-slate-200 pl-6 dark:border-slate-800 sm:pl-8"></ol>
     </div>
   </section>
 
@@ -132,7 +148,27 @@
   <section id="skills" class="border-t border-slate-200 bg-white py-16 dark:border-slate-800 dark:bg-slate-900/40" aria-labelledby="skills-title">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
       <h2 id="skills-title" class="reveal text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Skills &amp; Technologies</h2>
-      <div id="skills-grid" class="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3"></div>
+
+      <div class="reveal mt-5 flex flex-wrap items-center gap-3">
+        <span class="text-sm font-semibold text-slate-600 dark:text-slate-400">Core stack</span>
+        <ul id="core-stack" class="flex flex-wrap gap-2"></ul>
+      </div>
+
+      <div class="reveal mt-8 space-y-4">
+        <div class="relative max-w-md">
+          <label for="skill-search" class="sr-only">Search skills</label>
+          <svg class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="M21 21l-4.3-4.3"/></svg>
+          <input id="skill-search" type="search" autocomplete="off" placeholder="Search skills, e.g. Azure or SQL" class="w-full rounded-xl border border-slate-300 bg-white py-2.5 pl-9 pr-3 text-sm text-slate-900 placeholder-slate-500 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-600 dark:border-slate-700 dark:bg-slate-900 dark:text-white dark:placeholder-slate-400">
+        </div>
+        <div id="skill-cats" role="group" aria-label="Filter by category" class="flex flex-wrap gap-2"></div>
+        <p id="skill-status" class="text-sm text-slate-600 dark:text-slate-400" aria-live="polite"></p>
+      </div>
+
+      <div id="skills-grid" class="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3"></div>
+      <div id="skill-empty" class="mt-6 hidden rounded-2xl border border-dashed border-slate-300 p-8 text-center dark:border-slate-700">
+        <p class="font-medium text-slate-900 dark:text-white">No skills match your search.</p>
+        <button id="skill-reset" type="button" class="mt-3 rounded-full bg-teal-700 px-4 py-2 text-sm font-semibold text-white hover:bg-teal-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950">Clear filters</button>
+      </div>
     </div>
   </section>
 
@@ -140,8 +176,13 @@
   <section id="projects" class="py-16" aria-labelledby="proj-title">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
       <h2 id="proj-title" class="reveal text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Selected Work</h2>
-      <p class="reveal mt-2 max-w-2xl text-slate-600 dark:text-slate-400">Key deliverables drawn from my roles.</p>
-      <div id="projects-grid" class="mt-8 grid gap-6 md:grid-cols-2"></div>
+      <p class="reveal mt-2 max-w-2xl text-slate-600 dark:text-slate-400">Key deliverables from my professional roles and volunteer work.</p>
+
+      <h3 class="reveal mt-10 text-sm font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400">Professional work</h3>
+      <div id="projects-grid-pro" class="mt-4 grid gap-6 md:grid-cols-2"></div>
+
+      <h3 class="reveal mt-12 text-sm font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400">Volunteer projects</h3>
+      <div id="projects-grid-vol" class="mt-4 grid gap-6 md:grid-cols-2"></div>
     </div>
   </section>
 
@@ -219,6 +260,19 @@ const DATA = {
   nav: [['about','About'],['experience','Experience'],['skills','Skills'],['projects','Work'],['education','Education'],['volunteering','Volunteering'],['contact','Contact']],
   stats: [['17+','Years of experience'],['4+ PB','Data supported'],['8','Engineers mentored'],['80%+','Team velocity increase']],
   strengths: ['Analytical thinking','Communication','Problem-solving','Technical leadership','Time management','Ownership','Teamwork','Willingness to learn'],
+  coreStack: ['C# / .NET','Full Stack Development','SQL Server / T-SQL / SSRS','Azure','CI/CD','Production Support','System Architecture'],
+  pillars: [
+    { icon:'code', title:'Build', text:'Full-stack enterprise applications and APIs in C# and .NET, backed by SQL Server and secure Azure deployments.' },
+    { icon:'cog',  title:'Automate', text:'CI/CD, test and workflow automation that cut manual release effort by 83% and administrative effort by 55%.' },
+    { icon:'users', title:'Lead', text:'Technical leadership and mentorship of an 8-member engineering team, with team velocity up more than 80%.' }
+  ],
+  glance: [
+    ['Location','Calgary, Alberta, Canada'],
+    ['Experience','17 years in enterprise software'],
+    ['Primary stack','C#, .NET, SQL Server, Azure'],
+    ['Currently','Cohere · MCK Consulting Canada'],
+    ['Education','MSc Computer Science, Mapúa University']
+  ],
   experience: [
     { role:'Data Annotation Specialist, Software Engineering', company:'Cohere', loc:'Calgary, Alberta, Canada', dates:'Aug 2026 – Present', bullets:[
       'Evaluate AI-generated code, debugging responses and codebase analyses to identify programming errors, reliability risks and improvement opportunities.',
@@ -285,17 +339,16 @@ const DATA = {
     ['Delivery & Leadership','Agile, Scrum, JIRA, mentoring, delivery planning, effort estimation, scope assessment, risk management, cost analysis, technical documentation']
   ],
   projects: [
-    { name:'YMCA Volunteer Attendance Dashboard', org:'YMCA Calgary', desc:'An interactive dashboard that turns volunteer attendance into clear, actionable insight for YMCA Saddletowne’s Volleyball and Youth Room outreach programs in Calgary, helping coordinators see participation trends at a glance.', tech:['Interactive Dashboard','Data Visualization','Attendance Analytics','JavaScript'], outcome:'Gave program coordinators a clear view of volunteer attendance across two outreach programs', link:'https://princedeaustria.github.io/ymca/' },
-    { name:'Volunteer Desk', org:'TELUS Spark Science Centre', desc:'A responsive, browser-based single-page application for science centres that streamlines volunteer check-in and check-out, asset tracking and roster management, with CSV import and export. It runs entirely in the browser, so no backend is required.', tech:['JavaScript','HTML','CSS','Single-Page Application','CSV Import/Export'], outcome:'One lightweight, no-backend tool covering check-in, assets, rosters and data exchange', link:'https://princedeaustria.github.io/volunteerdesk/' },
-    { name:'Change Management Tracker', org:'YWCA Calgary', desc:'A centralized Power Platform solution for planning, approving and tracking organizational and technical changes. It gives stakeholders clear visibility, reinforces accountability and strengthens risk management, so every change is implemented smoothly and documented accurately.', tech:['Power Apps','Power Automate','Power Platform','SharePoint List','Project Documentation'], outcome:'One auditable source of truth for change requests, approvals and outcomes', link:'https://github.com/princedeaustria/change-management-tracker' },
-    { name:'Teams Voice On-Call Automation', org:'YWCA Calgary', desc:'A Power Automate workflow that generates the annual on-call schedule, validates schedule changes and syncs updates to the Teams Voice auto-attendant. It improves accuracy, cuts manual effort and keeps call routing current and reliable.', tech:['Power Automate','SharePoint List','Project Documentation'], outcome:'Over 90% improvement in process reliability, notifications and efficiency' },
-    { name:'LINC Setup', org:'YWCA Calgary', desc:'A PowerShell automation that provisions and configures machines for LINC use. It standardizes setup, reduces manual work and improves consistency, so systems are ready quickly and reliably.', tech:['PowerShell','Process Automation','Project Documentation'],
-  outcome:'75% less manual effort in machine setup', link:'https://github.com/princedeaustria/linc-setup' },
-    { name:'Gauge Test Automation Framework', org:'Exro Technologies', desc:'Modular C# test automation for .NET WPF applications integrating CodeBeamer REST APIs, Swagger validation, JSON-driven test sets, logging and dynamic reporting.', tech:['C#','.NET WPF','Gauge','CodeBeamer API','Swagger'], outcome:'93% increase in test coverage' },
-    { name:'CI/CD Release Automation', org:'Exro Technologies', desc:'GitHub Actions pipelines automating builds, unit testing, releases and production deployment with Git-based source control.', tech:['GitHub Actions','Git','C#'], outcome:'83% reduction in manual release effort' },
-    { name:'Microsoft 365 Automation Suite', org:'YWCA Calgary', desc:'Five production-ready solutions on Power Platform with Microsoft Graph integrations and secure Dataverse data models.', tech:['Power Apps','Power Automate','Dataverse','SharePoint','Microsoft Graph'], outcome:'55% less manual administrative effort' },
-    { name:'Enterprise Data Platform Delivery', org:'Aprimo', desc:'Full-cycle C#/.NET application delivery with SQL Server tuning, SSRS reporting, Azure deployments and improved CI/CD pipelines.', tech:['C#','.NET','SQL Server','SSRS','Azure DevOps','PowerShell'], outcome:'4+ PB supported; 50%+ higher release frequency', link:'https://mo.aprimo.com/' },
-    { name:'Emerson Guardian Support Platform', org:'Emerson Process Management', desc:'A secure customer-facing platform that gives Emerson automation customers one place to reach 24/7 product support, download software and hotfixes, and manage subscriptions and licenses. It also provides an inventory of system components, serial numbers and software versions, plus activation for AMS Device Manager.', tech:['C#','ASP.NET','SQL Server','Web Services','Software Licensing'], outcome:'A single entry point for support, licensing and lifecycle management across DeltaV, Ovation and AMS products', link:'https://guardian.emerson.com/' }
+    { type:'pro', name:'Change Management Tracker', org:'YWCA Calgary', desc:'A centralized Power Platform solution for planning, approving and tracking organizational and technical changes. It gives stakeholders clear visibility, reinforces accountability and strengthens risk management, so every change is implemented smoothly and documented accurately.', tech:['Power Apps','Power Automate','Power Platform','SharePoint List','Project Documentation'], outcome:'One auditable source of truth for change requests, approvals and outcomes', link:'https://github.com/princedeaustria/change-management-tracker' },
+    { type:'pro', name:'Teams Voice On-Call Automation', org:'YWCA Calgary', desc:'A Power Automate workflow that generates the annual on-call schedule, validates schedule changes and syncs updates to the Teams Voice auto-attendant. It improves accuracy, cuts manual effort and keeps call routing current and reliable.', tech:['Power Automate','SharePoint List','Project Documentation'], outcome:'Over 90% improvement in process reliability, notifications and efficiency' },
+    { type:'pro', name:'LINC Setup', org:'YWCA Calgary', desc:'A PowerShell automation that provisions and configures machines for LINC use. It standardizes setup, reduces manual work and improves consistency, so systems are ready quickly and reliably.', tech:['PowerShell','Process Automation','Project Documentation'], outcome:'75% less manual effort in machine setup', link:'https://github.com/princedeaustria/linc-setup' },
+    { type:'pro', name:'Microsoft 365 Automation Suite', org:'YWCA Calgary', desc:'Five production-ready solutions on Power Platform with Microsoft Graph integrations and secure Dataverse data models.', tech:['Power Apps','Power Automate','Dataverse','SharePoint','Microsoft Graph'], outcome:'55% less manual administrative effort' },
+    { type:'pro', name:'Gauge Test Automation Framework', org:'Exro Technologies', desc:'Modular C# test automation for .NET WPF applications integrating CodeBeamer REST APIs, Swagger validation, JSON-driven test sets, logging and dynamic reporting.', tech:['C#','.NET WPF','Gauge','CodeBeamer API','Swagger'], outcome:'93% increase in test coverage' },
+    { type:'pro', name:'CI/CD Release Automation', org:'Exro Technologies', desc:'GitHub Actions pipelines automating builds, unit testing, releases and production deployment with Git-based source control.', tech:['GitHub Actions','Git','C#'], outcome:'83% reduction in manual release effort' },
+    { type:'pro', name:'Enterprise Data Platform Delivery', org:'Aprimo', desc:'Full-cycle C#/.NET application delivery with SQL Server tuning, SSRS reporting, Azure deployments and improved CI/CD pipelines.', tech:['C#','.NET','SQL Server','SSRS','Azure DevOps','PowerShell'], outcome:'4+ PB supported; 50%+ higher release frequency', link:'https://mo.aprimo.com/' },
+    { type:'pro', name:'Emerson Guardian Support Platform', org:'Emerson Process Management', desc:'A secure customer-facing platform that gives Emerson automation customers one place to reach 24/7 product support, download software and hotfixes, and manage subscriptions and licenses. It also provides an inventory of system components, serial numbers and software versions, plus activation for AMS Device Manager.', tech:['C#','ASP.NET','SQL Server','Web Services','Software Licensing'], outcome:'A single entry point for support, licensing and lifecycle management across DeltaV, Ovation and AMS products', link:'https://guardian.emerson.com/' },
+    { type:'vol', name:'YMCA Volunteer Attendance Dashboard', org:'YMCA Calgary', desc:'An interactive dashboard that turns volunteer attendance into clear, actionable insight for YMCA Saddletowne’s Volleyball and Youth Room outreach programs in Calgary, helping coordinators see participation trends at a glance.', tech:['Interactive Dashboard','Data Visualization','Attendance Analytics','JavaScript'], outcome:'Gave program coordinators a clear view of volunteer attendance across two outreach programs', link:'https://princedeaustria.github.io/ymca/' },
+    { type:'vol', name:'Volunteer Desk', org:'TELUS Spark Science Centre', desc:'A responsive, browser-based single-page application for science centres that streamlines volunteer check-in and check-out, asset tracking and roster management, with CSV import and export. It runs entirely in the browser, so no backend is required.', tech:['JavaScript','HTML','CSS','Single-Page Application','CSV Import/Export'], outcome:'One lightweight, no-backend tool covering check-in, assets, rosters and data exchange', link:'https://princedeaustria.github.io/volunteerdesk/' }
   ],
   education: [
     { degree:'Master of Science in Computer Science', school:'Mapúa University', year:2007, note:'Assessed by ICES as equivalent to a one-year Canadian Master’s degree' },
@@ -420,37 +473,23 @@ function render() {
   });
 
   const stats = $('#stats');
-  if (stats) DATA.stats.forEach(([v, l]) => stats.appendChild(el('div', 'rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900', `<dt class="text-sm text-slate-600 dark:text-slate-400 order-2">${esc(l)}</dt><dd class="text-2xl font-extrabold text-teal-700 dark:text-teal-400">${esc(v)}</dd>`)));
+  if (stats) DATA.stats.forEach(([v, l]) => stats.appendChild(el('div', 'flex flex-col rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900',
+    `<dt class="order-2 text-sm text-slate-600 dark:text-slate-400">${esc(l)}</dt><dd class="order-1 text-2xl font-extrabold text-teal-700 dark:text-teal-400">${esc(v)}</dd>`)));
   const st = $('#strengths');
   if (st) DATA.strengths.forEach(s => st.appendChild(el('li', 'rounded-full bg-teal-50 px-3 py-1 text-sm font-medium text-teal-900 dark:bg-teal-950 dark:text-teal-200', esc(s))));
 
-  const tl = $('#timeline');
-  if (tl) DATA.experience.forEach(j => {
-    const li = el('li', 'reveal relative');
-    li.innerHTML = `<span class="timeline-dot absolute -left-[33px] top-2 h-3 w-3 rounded-full bg-teal-600 sm:-left-[41px]" aria-hidden="true"></span>
-      <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <div class="flex flex-wrap items-baseline justify-between gap-x-4">
-          <h3 class="text-lg font-bold text-slate-900 dark:text-white">${esc(j.role)}</h3>
-          <p class="text-sm font-medium text-teal-700 dark:text-teal-400">${esc(j.dates)}</p>
-        </div>
-        <p class="mt-1 text-sm text-slate-600 dark:text-slate-400"><span class="font-semibold text-slate-800 dark:text-slate-200">${esc(j.company)}</span> · ${esc(fmtLoc(j.loc))}</p>
-        <ul class="mt-4 list-disc space-y-2 pl-5 text-[15px] leading-relaxed marker:text-teal-600">${j.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>
-      </div>`;
-    tl.appendChild(li);
-  });
-
-  const sg = $('#skills-grid');
-  if (sg) DATA.skills.forEach(([t, items]) => sg.appendChild(el('article', card,
-    `<h3 class="font-semibold text-slate-900 dark:text-white">${esc(t)}</h3><ul class="mt-3 flex flex-wrap gap-1.5">${items.split(', ').map(i => `<li class="rounded-md bg-slate-100 px-2 py-1 text-xs font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-200">${esc(i)}</li>`).join('')}</ul>`)));
-
-  const pg = $('#projects-grid');
-  if (pg) DATA.projects.forEach(p => pg.appendChild(el('article', card + ' flex flex-col',
+  const projectCard = p => el('article', card + ' flex flex-col',
     `<p class="text-xs font-semibold uppercase tracking-wider text-teal-700 dark:text-teal-400">${esc(p.org)}</p>
-       <h3 class="mt-1 text-lg font-bold text-slate-900 dark:text-white">${esc(p.name)}</h3>
-       <p class="mt-2 text-[15px] leading-relaxed">${esc(p.desc)}</p>
-       <p class="mt-3 rounded-lg bg-teal-50 px-3 py-2 text-sm font-semibold text-teal-900 dark:bg-teal-950 dark:text-teal-200">Outcome: ${esc(p.outcome)}</p>
-       <ul class="mt-3 flex flex-wrap gap-1.5">${p.tech.map(t => `<li class="rounded-md bg-slate-100 px-2 py-1 text-xs font-medium dark:bg-slate-800">${esc(t)}       </li>`).join('')}</ul>
-       ${p.link ? `<p class="mt-4 text-sm"><a href="${esc(p.link)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold        text-teal-700 hover:underline dark:text-teal-400 ${focusRing}">Visit ${esc(p.name)} ${ICONS.ext}<span class="sr-only">(opens in new tab)</span></a></p>` : ''}`)));
+     <h3 class="mt-1 text-lg font-bold text-slate-900 dark:text-white">${esc(p.name)}</h3>
+     <p class="mt-2 text-[15px] leading-relaxed">${esc(p.desc)}</p>
+     <p class="mt-3 rounded-lg bg-teal-50 px-3 py-2 text-sm font-semibold text-teal-900 dark:bg-teal-950 dark:text-teal-200">Outcome: ${esc(p.outcome)}</p>
+     <ul class="mt-3 flex flex-wrap gap-1.5">${p.tech.map(t => `<li class="rounded-md bg-slate-100 px-2 py-1 text-xs font-medium dark:bg-slate-800">${esc(t)}</li>`).join('')}</ul>
+     ${p.link ? `<p class="mt-4 text-sm"><a href="${esc(p.link)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-teal-700 hover:underline dark:text-teal-400 ${focusRing}">Visit ${esc(p.name)} ${ICONS.ext}<span class="sr-only">(opens in new tab)</span></a></p>` : ''}`);
+
+  [['pro', '#projects-grid-pro'], ['vol', '#projects-grid-vol']].forEach(([type, sel]) => {
+    const grid = $(sel); if (!grid) return;
+    DATA.projects.filter(p => p.type === type).forEach(p => grid.appendChild(projectCard(p)));
+  });
 
   const ed = $('#edu-list');
   if (ed) [...DATA.education].sort((a, b) => dir * (a.year - b.year)).forEach(e => ed.appendChild(el('li', card + ' flex flex-col',
@@ -565,23 +604,6 @@ function initScrollSpy() {
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 }
 
-function initVolunteerToggles() {
-  const grid = $('#vol-grid'); if (!grid) return;
-  grid.addEventListener('click', e => {
-    const btn = e.target.closest('button[data-toggle]'); if (!btn) return;
-    const panel = document.getElementById(btn.dataset.toggle); if (!panel) return;
-    const open = btn.getAttribute('aria-expanded') !== 'true';
-    panel.hidden = !open;
-    btn.setAttribute('aria-expanded', String(open));
-    const label = btn.querySelector('[data-label]');
-    if (label) label.textContent = open ? 'Show less' : `Show ${btn.dataset.count} more responsibilities`;
-    if (!open) {
-      const art = btn.closest('article');
-      if (art && art.getBoundingClientRect().top < 80) art.scrollIntoView({ block: 'start', behavior: reduceMotion() ? 'auto' : 'smooth' });
-    }
-  });
-}
-
 function initReveal() {
   const items = document.querySelectorAll('.reveal');
   if (!('IntersectionObserver' in window)) { items.forEach(i => i.classList.add('is-visible')); return; }
@@ -596,8 +618,214 @@ function initBackToTop() {
   btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduceMotion() ? 'auto' : 'smooth' }));
 }
 
+/* ============ SHARED UI ============ */
+Object.assign(ICONS, {
+  code:  '<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>',
+  cog:   '<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12a8 8 0 0113.7-5.7L20 4v6h-6l2.3-2.3A6 6 0 106 12M20 12a8 8 0 01-13.7 5.7L4 20v-6h6l-2.3 2.3A6 6 0 0018 12"/></svg>',
+  users: '<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.5 20a6.5 6.5 0 0113 0M16 4.5a3.5 3.5 0 010 7M18 14.5a6.5 6.5 0 013.5 5.5"/></svg>'
+});
+
+const PILL_BASE = 'rounded-full border px-3.5 py-1.5 text-sm font-medium transition ' + focusRing;
+const PILL_ON  = ['bg-teal-700','border-teal-700','text-white','dark:bg-teal-600','dark:border-teal-600'];
+const PILL_OFF = ['border-slate-300','text-slate-700','hover:bg-slate-100','dark:border-slate-700','dark:text-slate-300','dark:hover:bg-slate-800'];
+function setPill(btn, on) {
+  PILL_ON.forEach(c => btn.classList.toggle(c, on));
+  PILL_OFF.forEach(c => btn.classList.toggle(c, !on));
+  btn.setAttribute('aria-pressed', String(on));
+}
+function makePill(label, count) {
+  const b = el('button', PILL_BASE);
+  b.type = 'button';
+  b.innerHTML = esc(label) + (count != null ? ` <span class="ml-1 opacity-75">${count}</span>` : '');
+  return b;
+}
+
+function setToggle(btn, open) {
+  const panel = document.getElementById(btn.dataset.toggle); if (!panel) return;
+  panel.hidden = !open;
+  btn.setAttribute('aria-expanded', String(open));
+  const label = btn.querySelector('[data-label]');
+  if (label) label.textContent = open ? 'Show less' : `Show ${btn.dataset.count} more ${btn.dataset.noun || 'responsibilities'}`;
+}
+function initToggles() {
+  ['#vol-grid', '#timeline'].forEach(sel => {
+    const root = $(sel); if (!root) return;
+    root.addEventListener('click', e => {
+      const btn = e.target.closest('button[data-toggle]'); if (!btn) return;
+      const open = btn.getAttribute('aria-expanded') !== 'true';
+      setToggle(btn, open);
+      if (!open) {
+        const c = btn.closest('article, li');
+        if (c && c.getBoundingClientRect().top < 80) c.scrollIntoView({ block: 'start', behavior: reduceMotion() ? 'auto' : 'smooth' });
+      }
+      if (typeof syncExpandAll === 'function') syncExpandAll();
+    });
+  });
+}
+
+/* ============ ABOUT ============ */
+function renderAbout() {
+  const pg = $('#pillars');
+  if (pg) DATA.pillars.forEach(p => pg.appendChild(el('div', card,
+    `<span class="flex h-10 w-10 items-center justify-center rounded-xl bg-teal-50 text-teal-700 dark:bg-teal-950 dark:text-teal-300">${ICONS[p.icon] || ''}</span>
+     <h3 class="mt-4 font-bold text-slate-900 dark:text-white">${esc(p.title)}</h3>
+     <p class="mt-1 text-[15px] leading-relaxed">${esc(p.text)}</p>`)));
+  const gl = $('#glance');
+  if (gl) DATA.glance.forEach(([k, v]) => gl.appendChild(el('div', 'flex flex-col gap-0.5 py-3 sm:flex-row sm:gap-4',
+    `<dt class="w-28 shrink-0 text-sm font-semibold text-slate-500 dark:text-slate-400">${esc(k)}</dt><dd class="text-sm font-medium text-slate-900 dark:text-slate-100">${esc(v)}</dd>`)));
+}
+
+/* ============ EXPERIENCE ============ */
+const parseMonYear = s => { const [m, y] = s.trim().split(' '); return `${y}-${String(MONTHS.indexOf(m) + 1).padStart(2, '0')}`; };
+function parseRange(dates) {
+  const [a, b] = dates.split(/\s[–-]\s/);
+  return { start: parseMonYear(a), end: /present/i.test(b) ? null : parseMonYear(b) };
+}
+const regionOf = loc => /canada/i.test(loc) ? 'Canada' : loc.split(',').pop().trim();
+
+function syncExpandAll() {
+  const btn = $('#exp-expand'), tl = $('#timeline'); if (!btn || !tl) return;
+  const toggles = [...tl.querySelectorAll('li:not(.hidden) button[data-toggle]')];
+  btn.disabled = !toggles.length;
+  btn.textContent = toggles.length && toggles.every(b => b.getAttribute('aria-expanded') === 'true') ? 'Collapse all' : 'Expand all';
+}
+
+function renderExperience() {
+  const tl = $('#timeline'); if (!tl) return;
+  const LIMIT = 3;
+  DATA.experience.forEach((j, i) => {
+    const { start, end } = parseRange(j.dates);
+    const current = !end, region = regionOf(j.loc);
+    const dur = fmtDuration(monthsSpan(start, end));
+    const shown = j.bullets.slice(0, LIMIT), rest = j.bullets.slice(LIMIT);
+    const list = arr => arr.map(b => `<li>${esc(b)}</li>`).join('');
+    const panelId = `exp-more-${i}`;
+    const li = el('li', 'reveal relative scroll-mt-24');
+    li.dataset.region = region; li.dataset.current = String(current);
+    li.innerHTML = `<span class="timeline-dot absolute -left-[33px] top-2 h-3 w-3 rounded-full ${current ? 'bg-teal-600' : 'bg-slate-400 dark:bg-slate-600'} sm:-left-[41px]" aria-hidden="true"></span>
+      <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white">${esc(j.role)}</h3>
+          ${current ? '<span class="rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-semibold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">Current</span>' : ''}
+        </div>
+        <p class="mt-1 text-sm text-slate-600 dark:text-slate-400"><span class="font-semibold text-slate-800 dark:text-slate-200">${esc(j.company)}</span> · ${esc(fmtLoc(j.loc))}</p>
+        <p class="mt-2 text-sm font-medium text-teal-700 dark:text-teal-400">${esc(j.dates)} <span class="text-slate-500 dark:text-slate-400">· ${esc(dur)}</span></p>
+        <ul class="mt-4 list-disc space-y-2 pl-5 text-[15px] leading-relaxed marker:text-teal-600">${list(shown)}</ul>
+        ${rest.length ? `
+        <div id="${panelId}" hidden><ul class="mt-2 list-disc space-y-2 pl-5 text-[15px] leading-relaxed marker:text-teal-600">${list(rest)}</ul></div>
+        <button type="button" data-toggle="${panelId}" data-count="${rest.length}" data-noun="achievements" aria-expanded="false" aria-controls="${panelId}" class="mt-3 inline-flex min-h-[40px] items-center gap-1.5 rounded-lg text-sm font-semibold text-teal-700 hover:underline dark:text-teal-400 ${focusRing}">
+          <span data-label>Show ${rest.length} more achievements</span>${ICONS.chev}
+        </button>` : ''}
+      </div>`;
+    tl.appendChild(li);
+  });
+
+  const items = [...tl.children];
+  const startYear = Math.min(...DATA.experience.map(j => Number(parseRange(j.dates).start.slice(0, 4))));
+  const sum = $('#exp-summary'); if (sum) sum.textContent = `${DATA.experience.length} roles · ${startYear} – Present`;
+
+  const filters = [
+    ['All', () => true],
+    ['Current', li => li.dataset.current === 'true'],
+    ['Canada', li => li.dataset.region === 'Canada'],
+    ['Philippines', li => li.dataset.region === 'Philippines']
+  ];
+  const wrap = $('#exp-filters'), status = $('#exp-status');
+  const pills = filters.map(([name, fn]) => {
+    const b = makePill(name, items.filter(fn).length);
+    b.addEventListener('click', () => apply(name));
+    wrap && wrap.appendChild(b);
+    return [name, b];
+  });
+  function apply(name) {
+    const fn = filters.find(f => f[0] === name)[1];
+    let n = 0;
+    items.forEach(li => { const ok = fn(li); li.classList.toggle('hidden', !ok); if (ok) n++; });
+    pills.forEach(([nm, b]) => setPill(b, nm === name));
+    if (status) status.textContent = `Showing ${n} of ${items.length} roles`;
+    syncExpandAll();
+  }
+  const exp = $('#exp-expand');
+  if (exp) exp.addEventListener('click', () => {
+    const toggles = [...tl.querySelectorAll('li:not(.hidden) button[data-toggle]')];
+    const open = !toggles.every(b => b.getAttribute('aria-expanded') === 'true');
+    toggles.forEach(b => setToggle(b, open));
+    syncExpandAll();
+  });
+  apply('All');
+}
+
+/* ============ SKILLS ============ */
+const CHIP_BASE = 'skill-chip rounded-md px-2 py-1 text-xs font-medium';
+const CHIP_OFF = ['bg-slate-100','text-slate-700','dark:bg-slate-800','dark:text-slate-200'];
+const CHIP_ON  = ['bg-teal-100','text-teal-900','ring-1','ring-teal-500','dark:bg-teal-900','dark:text-teal-100'];
+
+function renderSkills() {
+  const grid = $('#skills-grid'); if (!grid) return;
+  const cs = $('#core-stack');
+  if (cs) DATA.coreStack.forEach(s => cs.appendChild(el('li', 'rounded-full bg-teal-700 px-3 py-1 text-sm font-semibold text-white dark:bg-teal-600', esc(s))));
+
+  let total = 0;
+  DATA.skills.forEach(([t, items]) => {
+    const list = items.split(', '); total += list.length;
+    const art = el('article', card); art.dataset.cat = t;
+    art.innerHTML = `<div class="flex items-baseline justify-between gap-2">
+        <h3 class="font-semibold text-slate-900 dark:text-white">${esc(t)}</h3>
+        <span class="text-xs font-medium text-slate-500 dark:text-slate-400">${list.length}</span>
+      </div>
+      <ul class="mt-3 flex flex-wrap gap-1.5">${list.map(i => `<li data-skill="${esc(i.toLowerCase())}" class="${CHIP_BASE} ${CHIP_OFF.join(' ')}">${esc(i)}</li>`).join('')}</ul>`;
+    grid.appendChild(art);
+  });
+
+  const state = { q: '', cat: 'All' };
+  const catWrap = $('#skill-cats'), input = $('#skill-search'), status = $('#skill-status'), empty = $('#skill-empty');
+  const cats = ['All', ...DATA.skills.map(s => s[0])];
+  const pills = cats.map(c => {
+    const b = makePill(c);
+    b.addEventListener('click', () => { state.cat = c; apply(); });
+    catWrap && catWrap.appendChild(b);
+    return [c, b];
+  });
+
+  function apply() {
+    const q = state.q.trim().toLowerCase();
+    let cards = 0, skills = 0;
+    grid.querySelectorAll('article').forEach(a => {
+      const catOk = state.cat === 'All' || a.dataset.cat === state.cat;
+      const titleHit = q && a.dataset.cat.toLowerCase().includes(q);
+      let any = false;
+      a.querySelectorAll('.skill-chip').forEach(c => {
+        const hit = !q || titleHit || c.dataset.skill.includes(q);
+        const mark = !!q && hit;
+        c.classList.toggle('hidden', !hit);
+        CHIP_ON.forEach(x => c.classList.toggle(x, mark));
+        CHIP_OFF.forEach(x => c.classList.toggle(x, !mark));
+        if (hit) { any = true; if (catOk) skills++; }
+      });
+      const show = catOk && any;
+      a.classList.toggle('hidden', !show);
+      if (show) cards++;
+    });
+    pills.forEach(([c, b]) => setPill(b, c === state.cat));
+    const filtered = q || state.cat !== 'All';
+    if (status) status.textContent = filtered
+      ? `Showing ${skills} skill${skills === 1 ? '' : 's'} in ${cards} categor${cards === 1 ? 'y' : 'ies'}`
+      : `${total} skills across ${DATA.skills.length} categories`;
+    if (empty) empty.classList.toggle('hidden', cards !== 0);
+  }
+  function reset() { state.q = ''; state.cat = 'All'; if (input) input.value = ''; apply(); }
+
+  if (input) {
+    input.addEventListener('input', () => { state.q = input.value; apply(); });
+    input.addEventListener('keydown', e => { if (e.key === 'Escape' && input.value) { e.preventDefault(); reset(); } });
+  }
+  const rb = $('#skill-reset'); if (rb) rb.addEventListener('click', reset);
+  apply();
+}
+
 document.addEventListener('DOMContentLoaded', () => {
-  render(); initTheme(); initMobileMenu(); initScrollSpy(); initVolunteerToggles(); initReveal(); initBackToTop();
+  render(); renderAbout(); renderExperience(); renderSkills();
+  initTheme(); initMobileMenu(); initScrollSpy(); initToggles(); initReveal(); initBackToTop();
 });
 </script>
 </body>
