@@ -1,14 +1,49 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="scroll-smooth no-js">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prince Cromwell de Austria, MSc | Senior Software Developer</title>
 <meta name="description" content="Senior Software Developer with over 17 years of experience in C#/.NET, Azure, SQL Server and CI/CD. Based in Calgary, Alberta.">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-  tailwind.config = { darkMode: 'class', theme: { extend: { fontFamily: { sans: ['Inter','system-ui','-apple-system','Segoe UI','Roboto','sans-serif'] } } } };
+<meta name="theme-color" content="#0f766e">
+<link rel="canonical" href="https://princedeaustria.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Cpath d='M12 11l-5 5 5 5M20 11l5 5-5 5' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<!-- Open Graph / social preview (replace the URLs with your final domain) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prince Cromwell de Austria, MSc | Senior Software Developer">
+<meta property="og:description" content="Senior Software Developer with over 17 years of experience in C#/.NET, Azure, SQL Server and CI/CD. Based in Calgary, Alberta.">
+<meta property="og:url" content="https://princedeaustria.github.io/">
+<meta property="og:image" content="https://princedeaustria.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prince Cromwell de Austria, Senior Software Developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prince Cromwell de Austria, MSc | Senior Software Developer">
+<meta name="twitter:description" content="Senior Software Developer with over 17 years of experience in C#/.NET, Azure, SQL Server and CI/CD.">
+<meta name="twitter:image" content="https://princedeaustria.github.io/assets/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Prince Cromwell de Austria",
+  "honorificSuffix": "MSc",
+  "jobTitle": "Senior Software Developer",
+  "url": "https://princedeaustria.github.io/",
+  "address": { "@type": "PostalAddress", "addressLocality": "Calgary", "addressRegion": "Alberta", "addressCountry": "CA" },
+  "sameAs": ["https://www.linkedin.com/in/princedeaustria", "https://github.com/princedeaustria"],
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Mapúa University" },
+    { "@type": "CollegeOrUniversity", "name": "Adamson University" }
+  ],
+  "knowsAbout": ["C#", ".NET", "Azure", "SQL Server", "CI/CD", "Microsoft Power Platform", "Test automation", "System architecture"]
+}
 </script>
+
+<!-- Compiled Tailwind (production). If the file is missing, the Play CDN loads as a temporary fallback. -->
+<link rel="stylesheet" href="assets/tailwind.css" onerror="this.onerror=null;var s=document.createElement('script');s.src='https://cdn.tailwindcss.com';s.onload=function(){if(window.tailwind){tailwind.config={darkMode:'class'};}};document.head.appendChild(s);">
+
 <script>
   try {
     var t = localStorage.getItem('theme'), s = localStorage.getItem('style');
@@ -23,6 +58,7 @@
   .reveal.is-visible { opacity: 1; transform: none; }
   html.no-js .reveal { opacity: 1; transform: none; }
   button[aria-expanded="true"] .chev { transform: rotate(180deg); }
+  #contact { scroll-margin-top: 4.5rem; }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto !important; }
     .reveal { opacity: 1; transform: none; transition: none; }
@@ -63,16 +99,19 @@
   html.fx .hover\:shadow-md:hover { box-shadow: 0 0 0 1px rgba(34,211,238,.4), 0 16px 48px -16px rgba(34,211,238,.45); }
   html.fx .hover\:border-teal-600:hover { border-color: #22d3ee; }
 
-  /* Accent gradients */
-  html.fx .bg-teal-700, html.fx .dark\:bg-teal-600 { background: linear-gradient(135deg, #0891b2, #6d28d9); }
-  html.fx .hover\:bg-teal-800:hover { background: linear-gradient(135deg, #0e7490, #5b21b6); }
+  /* Accent gradients (start colour chosen so white text keeps AA contrast) */
+  html.fx .bg-teal-700, html.fx .dark\:bg-teal-600 { background: linear-gradient(135deg, #0e7490, #6d28d9); }
+  html.fx .hover\:bg-teal-800:hover { background: linear-gradient(135deg, #155e75, #5b21b6); }
   html.fx .border-teal-700, html.fx .dark\:border-teal-600 { border-color: transparent; }
-  html.fx header a[href="#contact"] { background: linear-gradient(135deg, #06b6d4, #7c3aed); color: #fff; box-shadow: 0 0 24px rgba(34,211,238,.35); }
+  html.fx header > nav a[href="#contact"] { background: linear-gradient(135deg, #0e7490, #6d28d9); color: #fff; box-shadow: 0 0 24px rgba(34,211,238,.35); }
   html.fx #contact .bg-gradient-to-br { background: linear-gradient(135deg, #0e7490 0%, #4c1d95 58%, #0a0f24 100%); box-shadow: 0 0 0 1px rgba(103,232,249,.35), 0 30px 90px -30px rgba(34,211,238,.45); }
   html.fx #email-cta { box-shadow: 0 0 32px rgba(103,232,249,.35); }
 
   /* Typography */
-  html.fx #hero-title, html.fx #stats dd { background: linear-gradient(90deg, #f0f9ff 0%, #67e8f9 48%, #a78bfa 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; }
+  html.fx #hero-title, html.fx #stats dd { color: #a5f3fc; background: linear-gradient(90deg, #f0f9ff 0%, #67e8f9 48%, #a78bfa 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  @supports not ((-webkit-background-clip: text) or (background-clip: text)) {
+    html.fx #hero-title, html.fx #stats dd { background: none; -webkit-text-fill-color: currentColor; color: #a5f3fc; }
+  }
   html.fx section h2[id$="-title"] { text-shadow: 0 0 28px rgba(34,211,238,.28); }
   html.fx .tracking-widest, html.fx .tracking-wider { font-family: ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: .14em; }
 
@@ -91,9 +130,31 @@
     html.fx body::before { animation: fx-drift 26s ease-in-out infinite; }
     html.fx .ring-slate-700 { animation: fx-float 8s ease-in-out infinite; }
   }
+
+  /* ===== Print / Save as PDF ===== */
+  @media print {
+    header.sticky, #back-to-top, #exp-filters, #exp-expand, #exp-status, #earlier-toggle, #cert-more,
+    #more-work-toggle, #skill-controls, #skill-empty, #hero-actions, .no-print { display: none !important; }
+    [hidden], .cert-extra, .earlier-role, .more-work { display: block !important; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    body { background: #fff !important; }
+    section { padding-top: 1.25rem !important; padding-bottom: 1.25rem !important; }
+    article, li { break-inside: avoid; }
+    #contact .bg-gradient-to-br { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
 </style>
 </head>
 <body class="bg-slate-50 text-slate-700 antialiased dark:bg-slate-950 dark:text-slate-300 font-sans">
+<noscript>
+  <div style="padding:16px;background:#ecfeff;border-bottom:1px solid #67e8f9;color:#0f172a;font-family:system-ui,sans-serif;font-size:15px;line-height:1.5">
+    <strong>Prince Cromwell de Austria, MSc – Senior Software Developer (Calgary, Alberta).</strong>
+    This portfolio uses JavaScript to show experience, skills, projects and certifications. With scripts disabled you can still reach me at
+    <a href="mailto:prince.deaustria@gmail.com">prince.deaustria@gmail.com</a>,
+    <a href="https://www.linkedin.com/in/princedeaustria">LinkedIn</a>,
+    <a href="https://github.com/princedeaustria">GitHub</a> or
+    <a href="Prince-de-Austria-Resume.pdf">download my resume (PDF)</a>.
+  </div>
+</noscript>
 <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-teal-700 focus:px-4 focus:py-2 focus:text-white">Skip to content</a>
 
 <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
@@ -105,7 +166,7 @@
       <span class="text-sm font-bold tracking-tight text-slate-900 dark:text-white">Prince de Austria</span>
     </a>
 
-    <div class="hidden items-center gap-3 lg:flex">
+    <div class="hidden items-center gap-3 xl:flex">
       <ul id="desktop-nav" class="flex items-center gap-1 rounded-full border border-slate-200 bg-slate-100/80 p-1 dark:border-slate-800 dark:bg-slate-900"></ul>
       <a href="#contact" class="inline-flex items-center gap-2 rounded-full bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-teal-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2 dark:bg-white dark:text-slate-900 dark:hover:bg-teal-300 dark:focus-visible:ring-offset-slate-950">
         Let's Connect
@@ -122,12 +183,12 @@
         <svg class="h-5 w-5 dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
         <svg class="hidden h-5 w-5 dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path stroke-linecap="round" d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4l1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
       </button>
-      <button id="menu-toggle" type="button" class="rounded-full p-2 text-slate-600 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:text-slate-300 dark:hover:bg-slate-800 lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <button id="menu-toggle" type="button" class="rounded-full p-2 text-slate-600 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:text-slate-300 dark:hover:bg-slate-800 xl:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
         <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
     </div>
   </nav>
-  <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-4 pb-4 shadow-lg dark:border-slate-800 dark:bg-slate-950 lg:hidden">
+  <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-4 pb-4 shadow-lg dark:border-slate-800 dark:bg-slate-950 xl:hidden">
     <ul id="mobile-nav" class="space-y-1 pt-3"></ul>
   </div>
 </header>
@@ -140,8 +201,12 @@
         <p class="text-sm font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400">Senior Software Developer · Calgary, Alberta</p>
         <h1 id="hero-title" class="mt-3 text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl lg:text-6xl">Prince Cromwell de Austria, MSc</h1>
         <p class="mt-4 max-w-2xl text-lg font-medium leading-relaxed text-slate-600 dark:text-slate-400">C# / .NET · Full Stack Development · SQL Server / T-SQL / SSRS · Azure · CI/CD · Production Support · System Architecture · Microsoft Power Platform</p>
+        <p class="mt-4 inline-flex items-center gap-2 rounded-full border border-emerald-300 bg-emerald-50 px-3 py-1 text-sm font-medium text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950 dark:text-emerald-200">
+          <span class="h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true"></span>
+          Open to senior software development roles · Calgary, Alberta
+        </p>
         <p class="mt-5 max-w-2xl text-lg leading-relaxed">I deliver secure, scalable enterprise applications across the full software lifecycle, from requirements and architecture to deployment and production support, backed by over 17 years of hands-on experience.</p>
-        <div class="mt-8 flex flex-wrap gap-3">
+        <div id="hero-actions" class="mt-8 flex flex-wrap gap-3">
           <a href="#contact" class="rounded-lg bg-teal-700 px-5 py-3 font-semibold text-white shadow-sm transition hover:bg-teal-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950">Get in touch</a>
           <a href="#experience" class="rounded-lg border border-slate-300 px-5 py-3 font-semibold text-slate-800 transition hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:border-slate-700 dark:text-slate-100 dark:hover:bg-slate-800">View experience</a>
         </div>
@@ -210,6 +275,12 @@
       <div id="exp-filters" role="group" aria-label="Filter roles" class="reveal mt-6 flex flex-wrap gap-2"></div>
       <p id="exp-status" class="mt-3 text-sm text-slate-600 dark:text-slate-400" aria-live="polite"></p>
       <ol id="timeline" class="mt-8 space-y-10 border-l-2 border-slate-200 pl-6 dark:border-slate-800 sm:pl-8"></ol>
+      <div class="mt-8">
+        <button id="earlier-toggle" type="button" aria-expanded="false" aria-controls="timeline" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-200 bg-teal-50 px-5 py-2 text-sm font-semibold text-teal-900 transition hover:bg-teal-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:border-teal-900 dark:bg-teal-950 dark:text-teal-200 dark:hover:bg-teal-900">
+          <span data-label>Show earlier career</span>
+          <svg class="chev h-4 w-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+        </button>
+      </div>
     </div>
   </section>
 
@@ -223,7 +294,7 @@
         <ul id="core-stack" class="flex flex-wrap gap-2"></ul>
       </div>
 
-      <div class="reveal mt-8 space-y-4">
+      <div id="skill-controls" class="reveal mt-8 space-y-4">
         <div class="relative max-w-md">
           <label for="skill-search" class="sr-only">Search skills</label>
           <svg class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="M21 21l-4.3-4.3"/></svg>
@@ -245,13 +316,25 @@
   <section id="projects" class="py-16" aria-labelledby="proj-title">
     <div class="mx-auto max-w-6xl px-4 sm:px-6">
       <h2 id="proj-title" class="reveal text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Selected Work</h2>
-      <p class="reveal mt-2 max-w-2xl text-slate-600 dark:text-slate-400">Key deliverables from my professional roles and volunteer work.</p>
+      <p class="reveal mt-2 max-w-2xl text-slate-600 dark:text-slate-400">Four flagship projects from my professional roles and volunteer work, with more available below.</p>
 
-      <h3 class="reveal mt-10 text-sm font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400">Professional work</h3>
-      <div id="projects-grid-pro" class="mt-4 grid gap-6 md:grid-cols-2"></div>
+      <h3 class="reveal mt-10 text-sm font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400">Featured projects</h3>
+      <div id="projects-featured" class="mt-4 grid gap-6 md:grid-cols-2"></div>
 
-      <h3 class="reveal mt-12 text-sm font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400">Volunteer projects</h3>
-      <div id="projects-grid-vol" class="mt-4 grid gap-6 md:grid-cols-2"></div>
+      <div class="mt-8">
+        <button id="more-work-toggle" type="button" aria-expanded="false" aria-controls="more-work" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-200 bg-teal-50 px-5 py-2 text-sm font-semibold text-teal-900 transition hover:bg-teal-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:border-teal-900 dark:bg-teal-950 dark:text-teal-200 dark:hover:bg-teal-900">
+          <span data-label>Show all work</span>
+          <svg class="chev h-4 w-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+        </button>
+      </div>
+
+      <div id="more-work" class="more-work mt-10 hidden">
+        <h3 class="text-sm font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400">Professional work</h3>
+        <div id="projects-grid-pro" class="mt-4 grid gap-6 md:grid-cols-2"></div>
+
+        <h3 class="mt-12 text-sm font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400">Volunteer projects</h3>
+        <div id="projects-grid-vol" class="mt-4 grid gap-6 md:grid-cols-2"></div>
+      </div>
     </div>
   </section>
 
@@ -272,6 +355,12 @@
         </div>
         <p id="cert-hint" class="reveal mt-2 text-sm text-slate-600 dark:text-slate-400">Select a credential to view the verified certificate.</p>
         <ul id="cert-list" class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3"></ul>
+        <div class="mt-6">
+          <button id="cert-more" type="button" aria-expanded="false" aria-controls="cert-list" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-200 bg-teal-50 px-5 py-2 text-sm font-semibold text-teal-900 transition hover:bg-teal-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:border-teal-900 dark:bg-teal-950 dark:text-teal-200 dark:hover:bg-teal-900">
+            <span data-label>Show all credentials</span>
+            <svg class="chev h-4 w-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+          </button>
+        </div>
       </div>
     </div>
   </section>
@@ -295,10 +384,12 @@
             <p class="text-sm font-semibold uppercase tracking-widest text-teal-100">Contact</p>
             <h2 id="contact-title" class="mt-3 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">Let's Connect</h2>
             <p class="mt-4 max-w-md text-lg leading-relaxed text-teal-50">Open to senior software development opportunities and collaboration. Based in Calgary, Alberta, Canada.</p>
-            <a id="email-cta" href="mailto:prince.deaustria@gmail.com" class="mt-8 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 font-semibold text-teal-900 shadow-sm transition hover:bg-teal-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-teal-800">
-              Send an email
-              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a id="email-cta" href="mailto:prince.deaustria@gmail.com" class="inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 font-semibold text-teal-900 shadow-sm transition hover:bg-teal-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-teal-800">
+                Send an email
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
           </div>
           <ul id="contact-list" class="min-w-0 space-y-3"></ul>
         </div>
@@ -310,7 +401,10 @@
 <footer class="border-t border-slate-200 py-8 dark:border-slate-800">
   <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 text-sm sm:flex-row sm:px-6">
     <p>&copy; <span id="year">2026</span> Prince Cromwell de Austria. All rights reserved.</p>
-    <a href="#home" class="rounded font-medium text-teal-700 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:text-teal-400">Back to top &uarr;</a>
+    <div class="no-print flex items-center gap-4">
+      <button id="print-btn" type="button" class="rounded font-medium text-slate-600 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:text-slate-300">Print / Save as PDF</button>
+      <a href="#home" class="rounded font-medium text-teal-700 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600 dark:text-teal-400">Back to top &uarr;</a>
+    </div>
   </div>
 </footer>
 
@@ -322,7 +416,9 @@
 document.documentElement.classList.remove('no-js');
 
 /* ============ SETTINGS ============ */
-const SORT_ORDER = 'desc'; // 'asc' = oldest first, 'desc' = newest first (education & certifications)
+const SORT_ORDER = 'desc';                         // 'asc' = oldest first, 'desc' = newest first (education & certifications)
+const ANALYTICS_DOMAIN = '';                       // e.g. 'princedeaustria.github.io' to enable privacy-friendly Plausible analytics
+const CERTS_VISIBLE = 6;                           // credentials shown before "Show all"
 
 /* ============ DATA (edit here) ============ */
 const DATA = {
@@ -378,20 +474,20 @@ const DATA = {
       'Executed Azure deployments; supported production through state-of-health monitoring, incident management and monthly SLA ownership.',
       'Conducted peer code reviews and applied secure coding practices to prevent common vulnerabilities.',
       'Contributed to effort estimation, scope assessment, risk management and cost analysis.']},
-    { role:'Application Development and Support Manager', company:'Select Bytes', loc:'Makati City, Metro Manila, Philippines', dates:'Aug 2011 – Feb 2013', bullets:[
+    { earlier:true, role:'Application Development and Support Manager', company:'Select Bytes', loc:'Makati City, Metro Manila, Philippines', dates:'Aug 2011 – Feb 2013', bullets:[
       'Directed end-to-end software development and support across multiple projects.',
       'Led a 10-member cross-functional team spanning engineering, infrastructure and security, improving delivery timelines and system reliability.',
       'Translated complex business requirements into technical solutions, user stories and development priorities.',
       'Owned delivery governance across engineering, infrastructure and security workstreams.']},
-    { role:'Senior Software Developer', company:'MRM Worldwide', loc:'Makati City, Metro Manila, Philippines', dates:'Nov 2010 – Jul 2011', bullets:[
+    { earlier:true, role:'Senior Software Developer', company:'MRM Worldwide', loc:'Makati City, Metro Manila, Philippines', dates:'Nov 2010 – Jul 2011', bullets:[
       'Designed, developed and deployed full-stack web features for multiple client projects and campaigns.',
       'Improved application performance, scalability and user experience.',
       'Coordinated issue escalation and stakeholder communication to keep milestones on track.']},
-    { role:'Senior Software Developer', company:'Global One', loc:'Makati City, Metro Manila, Philippines', dates:'Mar 2009 – Jun 2010', bullets:[
+    { earlier:true, role:'Senior Software Developer', company:'Global One', loc:'Makati City, Metro Manila, Philippines', dates:'Mar 2009 – Jun 2010', bullets:[
       'Led R&D in Salesforce and Force.com, including custom web applications built with Force.com Sites.',
       'Provided technical pre-sales support that contributed to a 30%+ improvement in project win rates.',
       'Established reusable development practices and internal standards across client engagements.']},
-    { role:'Senior Software Developer', company:'Emerson Process Management', loc:'Ortigas City, Metro Manila, Philippines', dates:'Apr 2004 – Feb 2009', bullets:[
+    { earlier:true, role:'Senior Software Developer', company:'Emerson Process Management', loc:'Ortigas City, Metro Manila, Philippines', dates:'Apr 2004 – Feb 2009', bullets:[
       'Developed and deployed maintainable, standards-compliant software across 5 major product releases or modules.',
       'Influenced feature prioritization and release roadmaps with data-driven feedback on usability, performance and functionality.',
       'Collaborated with multiple engineering teams to align delivery with internal best practices and industry standards.']}
@@ -408,16 +504,16 @@ const DATA = {
     ['Delivery & Leadership','Agile, Scrum, JIRA, mentoring, delivery planning, effort estimation, scope assessment, risk management, cost analysis, technical documentation']
   ],
   projects: [
-    { type:'pro', name:'Change Management Tracker', org:'YWCA Calgary', desc:'A centralized Power Platform solution for planning, approving and tracking organizational and technical changes. It gives stakeholders clear visibility, reinforces accountability and strengthens risk management, so every change is implemented smoothly and documented accurately.', tech:['Power Apps','Power Automate','Power Platform','SharePoint List','Project Documentation'], outcome:'One auditable source of truth for change requests, approvals and outcomes', link:'https://github.com/princedeaustria/change-management-tracker' },
+    { featured:true, type:'pro', name:'Change Management Tracker', org:'YWCA Calgary', desc:'A centralized Power Platform solution for planning, approving and tracking organizational and technical changes. It gives stakeholders clear visibility, reinforces accountability and strengthens risk management, so every change is implemented smoothly and documented accurately.', tech:['Power Apps','Power Automate','Power Platform','SharePoint List','Project Documentation'], outcome:'One auditable source of truth for change requests, approvals and outcomes', link:'https://github.com/princedeaustria/change-management-tracker' },
+    { featured:true, type:'pro', name:'Gauge Test Automation Framework', org:'Exro Technologies', desc:'Modular C# test automation for .NET WPF applications integrating CodeBeamer REST APIs, Swagger validation, JSON-driven test sets, logging and dynamic reporting.', tech:['C#','.NET WPF','Gauge','CodeBeamer API','Swagger'], outcome:'93% increase in test coverage' },
+    { featured:true, type:'pro', name:'Enterprise Data Platform Delivery', org:'Aprimo', desc:'Full-cycle C#/.NET application delivery with SQL Server tuning, SSRS reporting, Azure deployments and improved CI/CD pipelines.', tech:['C#','.NET','SQL Server','SSRS','Azure DevOps','PowerShell'], outcome:'4+ PB supported; 50%+ higher release frequency', link:'https://mo.aprimo.com/' },
+    { featured:true, type:'vol', name:'Volunteer Desk', org:'TELUS Spark Science Centre', desc:'A responsive, browser-based single-page application for science centres that streamlines volunteer check-in and check-out, asset tracking and roster management, with CSV import and export. It runs entirely in the browser, so no backend is required.', tech:['JavaScript','HTML','CSS','Single-Page Application','CSV Import/Export'], outcome:'One lightweight, no-backend tool covering check-in, assets, rosters and data exchange', link:'https://princedeaustria.github.io/volunteerdesk/' },
     { type:'pro', name:'Teams Voice On-Call Automation', org:'YWCA Calgary', desc:'A Power Automate workflow that generates the annual on-call schedule, validates schedule changes and syncs updates to the Teams Voice auto-attendant. It improves accuracy, cuts manual effort and keeps call routing current and reliable.', tech:['Power Automate','SharePoint List','Project Documentation'], outcome:'Over 90% improvement in process reliability, notifications and efficiency' },
     { type:'pro', name:'LINC Setup', org:'YWCA Calgary', desc:'A PowerShell automation that provisions and configures machines for LINC use. It standardizes setup, reduces manual work and improves consistency, so systems are ready quickly and reliably.', tech:['PowerShell','Process Automation','Project Documentation'], outcome:'75% less manual effort in machine setup', link:'https://github.com/princedeaustria/linc-setup' },
     { type:'pro', name:'Microsoft 365 Automation Suite', org:'YWCA Calgary', desc:'Five production-ready solutions on Power Platform with Microsoft Graph integrations and secure Dataverse data models.', tech:['Power Apps','Power Automate','Dataverse','SharePoint','Microsoft Graph'], outcome:'55% less manual administrative effort' },
-    { type:'pro', name:'Gauge Test Automation Framework', org:'Exro Technologies', desc:'Modular C# test automation for .NET WPF applications integrating CodeBeamer REST APIs, Swagger validation, JSON-driven test sets, logging and dynamic reporting.', tech:['C#','.NET WPF','Gauge','CodeBeamer API','Swagger'], outcome:'93% increase in test coverage' },
     { type:'pro', name:'CI/CD Release Automation', org:'Exro Technologies', desc:'GitHub Actions pipelines automating builds, unit testing, releases and production deployment with Git-based source control.', tech:['GitHub Actions','Git','C#'], outcome:'83% reduction in manual release effort' },
-    { type:'pro', name:'Enterprise Data Platform Delivery', org:'Aprimo', desc:'Full-cycle C#/.NET application delivery with SQL Server tuning, SSRS reporting, Azure deployments and improved CI/CD pipelines.', tech:['C#','.NET','SQL Server','SSRS','Azure DevOps','PowerShell'], outcome:'4+ PB supported; 50%+ higher release frequency', link:'https://mo.aprimo.com/' },
     { type:'pro', name:'Emerson Guardian Support Platform', org:'Emerson Process Management', desc:'A secure customer-facing platform that gives Emerson automation customers one place to reach 24/7 product support, download software and hotfixes, and manage subscriptions and licenses. It also provides an inventory of system components, serial numbers and software versions, plus activation for AMS Device Manager.', tech:['C#','ASP.NET','SQL Server','Web Services','Software Licensing'], outcome:'A single entry point for support, licensing and lifecycle management across DeltaV, Ovation and AMS products', link:'https://guardian.emerson.com/' },
-    { type:'vol', name:'YMCA Volunteer Attendance Dashboard', org:'YMCA Calgary', desc:'An interactive dashboard that turns volunteer attendance into clear, actionable insight for YMCA Saddletowne’s Volleyball and Youth Room outreach programs in Calgary, helping coordinators see participation trends at a glance.', tech:['Interactive Dashboard','Data Visualization','Attendance Analytics','JavaScript'], outcome:'Gave program coordinators a clear view of volunteer attendance across two outreach programs', link:'https://princedeaustria.github.io/ymca/' },
-    { type:'vol', name:'Volunteer Desk', org:'TELUS Spark Science Centre', desc:'A responsive, browser-based single-page application for science centres that streamlines volunteer check-in and check-out, asset tracking and roster management, with CSV import and export. It runs entirely in the browser, so no backend is required.', tech:['JavaScript','HTML','CSS','Single-Page Application','CSV Import/Export'], outcome:'One lightweight, no-backend tool covering check-in, assets, rosters and data exchange', link:'https://princedeaustria.github.io/volunteerdesk/' }
+    { type:'vol', name:'YMCA Volunteer Attendance Dashboard', org:'YMCA Calgary', desc:'An interactive dashboard that turns volunteer attendance into clear, actionable insight for YMCA Saddletowne’s Volleyball and Youth Room outreach programs in Calgary, helping coordinators see participation trends at a glance.', tech:['Interactive Dashboard','Data Visualization','Attendance Analytics','JavaScript'], outcome:'Gave program coordinators a clear view of volunteer attendance across two outreach programs', link:'https://princedeaustria.github.io/ymca/' }
   ],
   education: [
     { degree:'Master of Science in Computer Science', school:'Mapúa University', year:2007, note:'Assessed by ICES as equivalent to a one-year Canadian Master’s degree' },
@@ -479,7 +575,7 @@ const DATA = {
       'Help participants build digital literacy skills, including internet browsing, email communication, and video conferencing platforms such as Zoom.',
       'Assist seniors, job seekers, and newcomers to Canada in developing confidence and independence with technology.']}
   ],
-  contact: [
+    contact: [
     ['Email','prince.deaustria@gmail.com','mailto:prince.deaustria@gmail.com','mail'],
     ['LinkedIn','linkedin.com/in/princedeaustria','https://www.linkedin.com/in/princedeaustria','linkedin'],
     ['GitHub','github.com/princedeaustria','https://github.com/princedeaustria','github']
@@ -494,6 +590,19 @@ const card = 'reveal rounded-2xl border border-slate-200 bg-white p-5 shadow-sm 
 const focusRing = 'focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-600';
 const fmtLoc = loc => /canada/i.test(loc) ? loc : loc.split(',').pop().trim();
 const reduceMotion = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* Shareable view state kept in the query string (e.g. ?exp=Canada&q=azure) */
+const URLP = {
+  get(k) { try { return new URLSearchParams(location.search).get(k); } catch (e) { return null; } },
+  set(obj) {
+    try {
+      const p = new URLSearchParams(location.search);
+      Object.entries(obj).forEach(([k, v]) => { if (v === null || v === '' || v === false) p.delete(k); else p.set(k, v); });
+      const qs = p.toString();
+      history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+    } catch (e) {}
+  }
+};
 
 const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const parseYM = s => { const [y, m] = s.split('-').map(Number); return { y, m: m - 1 }; };
@@ -516,18 +625,38 @@ const ICONS = {
   cap: '<svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3L2 8l10 5 10-5-10-5zM6 10.5V15c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg>',
   badge: '<svg class="h-5 w-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path stroke-linecap="round" stroke-linejoin="round" d="M8.5 13.5L7 21l5-3 5 3-1.5-7.5"/></svg>',
   ext: '<svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></svg>',
+  lock: '<svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 11V8a5 5 0 0110 0v3M6 11h12a1 1 0 011 1v7a1 1 0 01-1 1H6a1 1 0 01-1-1v-7a1 1 0 011-1z"/></svg>',
   heart: '<svg class="h-5 w-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg>',
   chev: '<svg class="chev h-4 w-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>',
   arrow: '<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>',
   mail: '<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6"/></svg>',
   linkedin: '<svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>',
-  github: '<svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>'
+  github: '<svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>',
+  code:  '<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>',
+  cog:   '<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12a8 8 0 0113.7-5.7L20 4v6h-6l2.3-2.3A6 6 0 106 12M20 12a8 8 0 01-13.7 5.7L4 20v-6h6l-2.3 2.3A6 6 0 0018 12"/></svg>',
+  users: '<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.5 20a6.5 6.5 0 0113 0M16 4.5a3.5 3.5 0 010 7M18 14.5a6.5 6.5 0 013.5 5.5"/></svg>'
 };
 
 /* Nav link styling (swapped by the scroll-spy) */
 const NAV_INACTIVE = ['text-slate-600','hover:bg-white','hover:text-slate-900','dark:text-slate-300','dark:hover:bg-slate-800','dark:hover:text-white'];
 const NAV_ACTIVE = ['bg-teal-700','text-white','shadow-sm','dark:bg-teal-600'];
 const NAV_BASE = { desktop: 'nav-link rounded-full px-3.5 py-1.5 text-sm font-medium transition ', mobile: 'nav-link block rounded-xl px-4 py-3 text-base font-medium transition ' };
+
+/* Pills (filters) */
+const PILL_BASE = 'rounded-full border px-3.5 py-1.5 text-sm font-medium transition ' + focusRing;
+const PILL_ON  = ['bg-teal-700','border-teal-700','text-white','dark:bg-teal-600','dark:border-teal-600'];
+const PILL_OFF = ['border-slate-300','text-slate-700','hover:bg-slate-100','dark:border-slate-700','dark:text-slate-300','dark:hover:bg-slate-800'];
+function setPill(btn, on) {
+  PILL_ON.forEach(c => btn.classList.toggle(c, on));
+  PILL_OFF.forEach(c => btn.classList.toggle(c, !on));
+  btn.setAttribute('aria-pressed', String(on));
+}
+function makePill(label, count) {
+  const b = el('button', PILL_BASE);
+  b.type = 'button';
+  b.innerHTML = esc(label) + (count != null ? ` <span class="ml-1 opacity-75">${count}</span>` : '');
+  return b;
+}
 
 /* ============ RENDER ============ */
 function render() {
@@ -553,11 +682,15 @@ function render() {
      <p class="mt-2 text-[15px] leading-relaxed">${esc(p.desc)}</p>
      <p class="mt-3 rounded-lg bg-teal-50 px-3 py-2 text-sm font-semibold text-teal-900 dark:bg-teal-950 dark:text-teal-200">Outcome: ${esc(p.outcome)}</p>
      <ul class="mt-3 flex flex-wrap gap-1.5">${p.tech.map(t => `<li class="rounded-md bg-slate-100 px-2 py-1 text-xs font-medium dark:bg-slate-800">${esc(t)}</li>`).join('')}</ul>
-     ${p.link ? `<p class="mt-4 text-sm"><a href="${esc(p.link)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-teal-700 hover:underline dark:text-teal-400 ${focusRing}">Visit ${esc(p.name)} ${ICONS.ext}<span class="sr-only">(opens in new tab)</span></a></p>` : ''}`);
+     ${p.link
+       ? `<p class="mt-4 text-sm"><a href="${esc(p.link)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-teal-700 hover:underline dark:text-teal-400 ${focusRing}">Visit ${esc(p.name)} ${ICONS.ext}<span class="sr-only">(opens in new tab)</span></a></p>`
+       : `<p class="mt-4 inline-flex items-center gap-1.5 text-sm text-slate-500 dark:text-slate-400">${ICONS.lock}<span>Internal – no public link</span></p>`}`);
 
+  const featured = $('#projects-featured');
+  if (featured) DATA.projects.filter(p => p.featured).forEach(p => featured.appendChild(projectCard(p)));
   [['pro', '#projects-grid-pro'], ['vol', '#projects-grid-vol']].forEach(([type, sel]) => {
     const grid = $(sel); if (!grid) return;
-    DATA.projects.filter(p => p.type === type).forEach(p => grid.appendChild(projectCard(p)));
+    DATA.projects.filter(p => p.type === type && !p.featured).forEach(p => grid.appendChild(projectCard(p)));
   });
 
   const ed = $('#edu-list');
@@ -571,13 +704,13 @@ function render() {
      ${e.note ? `<p class="mt-2 text-sm text-slate-600 dark:text-slate-400">${esc(e.note)}</p>` : ''}`)));
 
   const cl = $('#cert-list');
-  if (cl) [...DATA.certs].sort((a, b) => dir * (certKey(a[1]) - certKey(b[1]))).forEach(([n, d, url]) => {
+  if (cl) [...DATA.certs].sort((a, b) => dir * (certKey(a[1]) - certKey(b[1]))).forEach(([n, d, url], idx) => {
     const inner = `<span class="mt-0.5 text-teal-700 dark:text-teal-400">${ICONS.badge}</span>
       <span class="min-w-0 flex-1">
         <span class="block text-sm font-semibold leading-snug text-slate-900 dark:text-white">${esc(n)}</span>
         ${d ? `<span class="mt-1 inline-block rounded-md bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300">${esc(d)}</span>` : ''}
       </span>`;
-    const li = el('li', 'reveal');
+    const li = el('li', 'reveal' + (idx >= CERTS_VISIBLE ? ' hidden cert-extra' : ''));
     li.innerHTML = url
       ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer" class="group flex h-full items-start gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-teal-600 hover:shadow-md dark:border-slate-800 dark:bg-slate-900 ${focusRing}">${inner}<span class="mt-0.5 text-slate-400 transition group-hover:text-teal-700 dark:group-hover:text-teal-400">${ICONS.ext}</span><span class="sr-only">(view certificate, opens in new tab)</span></a>`
       : `<div class="flex h-full items-start gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">${inner}</div>`;
@@ -669,12 +802,32 @@ function initTheme() {
 }
 
 function initMobileMenu() {
-  const btn = $('#menu-toggle'), menu = $('#mobile-menu'); if (!btn || !menu) return;
-  const set = open => { menu.classList.toggle('hidden', !open); btn.setAttribute('aria-expanded', open); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); };
-  btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
+  const btn = $('#menu-toggle'), menu = $('#mobile-menu'), header = $('header');
+  if (!btn || !menu || !header) return;
+  const isOpen = () => btn.getAttribute('aria-expanded') === 'true';
+  const set = open => {
+    menu.classList.toggle('hidden', !open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    if (open) { const first = menu.querySelector('a'); if (first) first.focus(); }
+  };
+  btn.addEventListener('click', () => set(!isOpen()));
   menu.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') { set(false); btn.focus(); } });
-  window.matchMedia && matchMedia('(min-width: 1024px)').addEventListener?.('change', e => { if (e.matches) set(false); });
+
+  // Focus trap: Tab cycles through the visible header controls while the menu is open
+  document.addEventListener('keydown', e => {
+    if (!isOpen()) return;
+    if (e.key === 'Escape') { set(false); btn.focus(); return; }
+    if (e.key !== 'Tab') return;
+    const f = [...header.querySelectorAll('a[href], button:not([disabled])')].filter(n => n.offsetParent !== null);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1], active = document.activeElement;
+    if (e.shiftKey && active === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && active === last) { e.preventDefault(); first.focus(); }
+    else if (!f.includes(active)) { e.preventDefault(); first.focus(); }
+  });
+  document.addEventListener('click', e => { if (isOpen() && !e.target.closest('header')) set(false); });
+  window.matchMedia && matchMedia('(min-width: 1280px)').addEventListener?.('change', e => { if (e.matches && isOpen()) set(false); });
 }
 
 function initScrollSpy() {
@@ -710,28 +863,7 @@ function initBackToTop() {
   btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduceMotion() ? 'auto' : 'smooth' }));
 }
 
-/* ============ SHARED UI ============ */
-Object.assign(ICONS, {
-  code:  '<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>',
-  cog:   '<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12a8 8 0 0113.7-5.7L20 4v6h-6l2.3-2.3A6 6 0 106 12M20 12a8 8 0 01-13.7 5.7L4 20v-6h6l-2.3 2.3A6 6 0 0018 12"/></svg>',
-  users: '<svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.5 20a6.5 6.5 0 0113 0M16 4.5a3.5 3.5 0 010 7M18 14.5a6.5 6.5 0 013.5 5.5"/></svg>'
-});
-
-const PILL_BASE = 'rounded-full border px-3.5 py-1.5 text-sm font-medium transition ' + focusRing;
-const PILL_ON  = ['bg-teal-700','border-teal-700','text-white','dark:bg-teal-600','dark:border-teal-600'];
-const PILL_OFF = ['border-slate-300','text-slate-700','hover:bg-slate-100','dark:border-slate-700','dark:text-slate-300','dark:hover:bg-slate-800'];
-function setPill(btn, on) {
-  PILL_ON.forEach(c => btn.classList.toggle(c, on));
-  PILL_OFF.forEach(c => btn.classList.toggle(c, !on));
-  btn.setAttribute('aria-pressed', String(on));
-}
-function makePill(label, count) {
-  const b = el('button', PILL_BASE);
-  b.type = 'button';
-  b.innerHTML = esc(label) + (count != null ? ` <span class="ml-1 opacity-75">${count}</span>` : '');
-  return b;
-}
-
+/* ----- Show-more toggles (volunteering + experience bullets) ----- */
 function setToggle(btn, open) {
   const panel = document.getElementById(btn.dataset.toggle); if (!panel) return;
   panel.hidden = !open;
@@ -753,6 +885,63 @@ function initToggles() {
       if (typeof syncExpandAll === 'function') syncExpandAll();
     });
   });
+}
+
+/* ----- Selected Work: "Show all work" ----- */
+function initMoreWork() {
+  const btn = $('#more-work-toggle'), panel = $('#more-work'); if (!btn || !panel) return;
+  const n = DATA.projects.filter(p => !p.featured).length;
+  const set = open => {
+    panel.classList.toggle('hidden', !open);
+    btn.setAttribute('aria-expanded', String(open));
+    const lab = btn.querySelector('[data-label]');
+    if (lab) lab.textContent = open ? 'Show fewer projects' : `Show all work (${n} more)`;
+  };
+  btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
+  set(false);
+}
+
+/* ----- Certifications: "Show all credentials" ----- */
+function initCertToggle() {
+  const btn = $('#cert-more'), list = $('#cert-list'); if (!btn || !list) return;
+  const extras = [...list.querySelectorAll('.cert-extra')];
+  if (!extras.length) { btn.classList.add('hidden'); return; }
+  const set = open => {
+    extras.forEach(li => li.classList.toggle('hidden', !open));
+    btn.setAttribute('aria-expanded', String(open));
+    const lab = btn.querySelector('[data-label]');
+    if (lab) lab.textContent = open ? 'Show fewer credentials' : `Show all ${DATA.certs.length} credentials`;
+  };
+  btn.addEventListener('click', () => set(btn.getAttribute('aria-expanded') !== 'true'));
+  set(false);
+}
+
+/* ----- Print / Save as PDF: switch to light theme and expand collapsed content ----- */
+function initPrint() {
+  const root = document.documentElement; let saved = null;
+  const before = () => {
+    saved = { dark: root.classList.contains('dark'), fx: root.classList.contains('fx') };
+    root.classList.remove('dark', 'fx');
+    document.querySelectorAll('.reveal').forEach(e => e.classList.add('is-visible'));
+  };
+  const after = () => {
+    if (!saved) return;
+    root.classList.toggle('dark', saved.dark);
+    root.classList.toggle('fx', saved.fx);
+    saved = null;
+  };
+  window.addEventListener('beforeprint', before);
+  window.addEventListener('afterprint', after);
+  const btn = $('#print-btn'); if (btn) btn.addEventListener('click', () => window.print());
+}
+
+/* ----- Optional privacy-friendly analytics (Plausible), skipped when Do Not Track is on ----- */
+function initAnalytics() {
+  if (!ANALYTICS_DOMAIN) return;
+  if (navigator.doNotTrack === '1' || window.doNotTrack === '1') return;
+  const s = document.createElement('script');
+  s.defer = true; s.dataset.domain = ANALYTICS_DOMAIN; s.src = 'https://plausible.io/js/script.js';
+  document.head.appendChild(s);
 }
 
 /* ============ ABOUT ============ */
@@ -793,7 +982,7 @@ function renderExperience() {
     const list = arr => arr.map(b => `<li>${esc(b)}</li>`).join('');
     const panelId = `exp-more-${i}`;
     const li = el('li', 'reveal relative scroll-mt-24');
-    li.dataset.region = region; li.dataset.current = String(current);
+    li.dataset.region = region; li.dataset.current = String(current); li.dataset.earlier = String(!!j.earlier);
     li.innerHTML = `<span class="timeline-dot absolute -left-[33px] top-2 h-3 w-3 rounded-full ${current ? 'bg-teal-600' : 'bg-slate-400 dark:bg-slate-600'} sm:-left-[41px]" aria-hidden="true"></span>
       <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
@@ -822,21 +1011,42 @@ function renderExperience() {
     ['Canada', li => li.dataset.region === 'Canada'],
     ['Philippines', li => li.dataset.region === 'Philippines']
   ];
-  const wrap = $('#exp-filters'), status = $('#exp-status');
+  const state = { filter: 'All', earlier: URLP.get('earlier') === '1' };
+  const wanted = URLP.get('exp');
+  if (wanted && filters.some(f => f[0] === wanted)) state.filter = wanted;
+
+  const wrap = $('#exp-filters'), status = $('#exp-status'), earlierBtn = $('#earlier-toggle');
   const pills = filters.map(([name, fn]) => {
     const b = makePill(name, items.filter(fn).length);
-    b.addEventListener('click', () => apply(name));
+    b.addEventListener('click', () => { state.filter = name; apply(); });
     wrap && wrap.appendChild(b);
     return [name, b];
   });
-  function apply(name) {
-    const fn = filters.find(f => f[0] === name)[1];
-    let n = 0;
-    items.forEach(li => { const ok = fn(li); li.classList.toggle('hidden', !ok); if (ok) n++; });
-    pills.forEach(([nm, b]) => setPill(b, nm === name));
-    if (status) status.textContent = `Showing ${n} of ${items.length} roles`;
+
+  function apply() {
+    const fn = filters.find(f => f[0] === state.filter)[1];
+    let shown = 0, hiddenEarly = 0, earlyMatches = 0;
+    items.forEach(li => {
+      const match = fn(li), early = li.dataset.earlier === 'true';
+      const show = match && (!early || state.earlier);
+      li.classList.toggle('hidden', !show);
+      li.classList.toggle('earlier-role', early);
+      if (show) shown++;
+      if (match && early) { earlyMatches++; if (!state.earlier) hiddenEarly++; }
+    });
+    pills.forEach(([nm, b]) => setPill(b, nm === state.filter));
+    if (status) status.textContent = `Showing ${shown} of ${items.length} roles` + (hiddenEarly ? ` · ${hiddenEarly} earlier role${hiddenEarly === 1 ? '' : 's'} hidden` : '');
+    if (earlierBtn) {
+      earlierBtn.classList.toggle('hidden', earlyMatches === 0);
+      earlierBtn.setAttribute('aria-expanded', String(state.earlier));
+      const lab = earlierBtn.querySelector('[data-label]');
+      if (lab) lab.textContent = state.earlier ? 'Hide earlier career' : `Show earlier career (${earlyMatches} role${earlyMatches === 1 ? '' : 's'})`;
+    }
     syncExpandAll();
+    URLP.set({ exp: state.filter === 'All' ? null : state.filter, earlier: state.earlier ? '1' : null });
   }
+
+  if (earlierBtn) earlierBtn.addEventListener('click', () => { state.earlier = !state.earlier; apply(); });
   const exp = $('#exp-expand');
   if (exp) exp.addEventListener('click', () => {
     const toggles = [...tl.querySelectorAll('li:not(.hidden) button[data-toggle]')];
@@ -844,7 +1054,7 @@ function renderExperience() {
     toggles.forEach(b => setToggle(b, open));
     syncExpandAll();
   });
-  apply('All');
+  apply();
 }
 
 /* ============ SKILLS ============ */
@@ -869,9 +1079,12 @@ function renderSkills() {
     grid.appendChild(art);
   });
 
-  const state = { q: '', cat: 'All' };
-  const catWrap = $('#skill-cats'), input = $('#skill-search'), status = $('#skill-status'), empty = $('#skill-empty');
   const cats = ['All', ...DATA.skills.map(s => s[0])];
+  const catParam = URLP.get('cat');
+  const state = { q: URLP.get('q') || '', cat: cats.includes(catParam) ? catParam : 'All' };
+  const catWrap = $('#skill-cats'), input = $('#skill-search'), status = $('#skill-status'), empty = $('#skill-empty');
+  if (input) input.value = state.q;
+
   const pills = cats.map(c => {
     const b = makePill(c);
     b.addEventListener('click', () => { state.cat = c; apply(); });
@@ -904,6 +1117,7 @@ function renderSkills() {
       ? `Showing ${skills} skill${skills === 1 ? '' : 's'} in ${cards} categor${cards === 1 ? 'y' : 'ies'}`
       : `${total} skills across ${DATA.skills.length} categories`;
     if (empty) empty.classList.toggle('hidden', cards !== 0);
+    URLP.set({ q: state.q.trim() || null, cat: state.cat === 'All' ? null : state.cat });
   }
   function reset() { state.q = ''; state.cat = 'All'; if (input) input.value = ''; apply(); }
 
@@ -915,9 +1129,19 @@ function renderSkills() {
   apply();
 }
 
+/* If the page was opened from a shared link with filters, jump to that section */
+function scrollToSharedView() {
+  if (location.hash) return;
+  const target = (URLP.get('q') || URLP.get('cat')) ? 'skills' : (URLP.get('exp') || URLP.get('earlier')) ? 'experience' : null;
+  if (!target) return;
+  setTimeout(() => { const s = document.getElementById(target); if (s) s.scrollIntoView({ behavior: 'auto', block: 'start' }); }, 60);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   render(); renderAbout(); renderExperience(); renderSkills();
-  initTheme(); initMobileMenu(); initScrollSpy(); initToggles(); initReveal(); initBackToTop();
+  initCertToggle(); initMoreWork();
+  initTheme(); initMobileMenu(); initScrollSpy(); initToggles(); initReveal(); initBackToTop(); initPrint(); initAnalytics();
+  scrollToSharedView();
 });
 </script>
 </body>
