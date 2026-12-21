@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prince Cromwell de Austria, MSc | Senior Software Developer</title>
+<meta name="description" content="Senior Software Developer with over 17 years of experience in C#/.NET, Azure, SQL Server and CI/CD. Based in Calgary, Alberta.">
+<meta name="theme-color" content="#07141c">
+<link rel="canonical" href="https://princedeaustria.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307141c'/%3E%3Cpath d='M12 11l-5 5 5 5M20 11l5 5-5 5' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prince Cromwell de Austria, MSc | Senior Software Developer">
+<meta property="og:description" content="Senior Software Developer with over 17 years of experience in C#/.NET, Azure, SQL Server and CI/CD.">
+<meta property="og:url" content="https://princedeaustria.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07141c;--bg2:#0b1d29;--ink:#e8eef2;--mute:#93a4b0;--line:rgba(255,255,255,.12);--accent:#e8a87c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;color:#000;padding:.5rem 1rem;z-index:100}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.display{font-family:Syncopate,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em}
+
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;gap:1.5rem;padding:1.1rem clamp(1.25rem,4vw,3rem);background:linear-gradient(var(--bg),transparent)}
+.brand{font-family:Syncopate,sans-serif;font-weight:700;font-size:1rem}
+.rule{flex:1;height:1px;background:var(--line)}
+header nav{display:flex;gap:1.75rem;font-size:.9rem;color:var(--mute)}
+header nav a:hover{color:var(--ink)}
+@media(max-width:640px){header nav{gap:1rem;font-size:.8rem}.rule{display:none}header{justify-content:space-between}}
+
+.hero{min-height:100vh;display:flex;align-items:center;padding:7rem clamp(1.25rem,4vw,3rem) 4rem;position:relative;overflow:hidden;
+background:radial-gradient(60rem 30rem at 70% 20%,rgba(232,168,124,.18),transparent 60%),linear-gradient(180deg,#0f2b3a 0%,#0a1a24 55%,var(--bg) 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:38%;background:#0a1117;clip-path:polygon(0 55%,18% 70%,38% 48%,52% 62%,70% 35%,86% 58%,100% 45%,100% 100%,0 100%);opacity:.9}
+.hero-inner{position:relative;z-index:1;max-width:60rem}
+.identity{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.identity span{margin:0 .5rem;color:var(--mute)}
+h1{font-size:clamp(2.2rem,7vw,5.5rem);line-height:1.05;margin:1rem 0 1.25rem}
+h1 span{display:block}
+.lead{max-width:38rem;color:var(--mute);font-size:1.1rem}
+.actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem}
+.btn{display:inline-block;padding:.85rem 1.5rem;border:1px solid var(--ink);border-radius:999px;font-weight:500;font-size:.95rem;transition:.2s}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+
+section{padding:6rem clamp(1.25rem,4vw,3rem);max-width:72rem;margin:0 auto}
+.heading{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;flex-wrap:wrap;margin-bottom:3rem;border-bottom:1px solid var(--line);padding-bottom:1.5rem}
+h2{font-family:Syncopate,sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(1.5rem,4vw,2.6rem);line-height:1.1}
+.heading p{color:var(--mute);text-align:right}
+.eyebrow{display:block;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:.5rem}
+
+.projects{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))}
+.project{background:var(--bg2);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.toolbar{display:flex;align-items:center;gap:.4rem;padding:.7rem 1rem;border-bottom:1px solid var(--line);font-size:.75rem;color:var(--mute)}
+.toolbar i{width:9px;height:9px;border-radius:50%;background:#ffffff30}
+.toolbar span{margin-left:auto}
+.details{padding:1.5rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.details h3{font-size:1.25rem}
+.details p{color:var(--mute);font-size:.95rem}
+.outcome{color:var(--ink)!important}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+.tags li{list-style:none;font-size:.75rem;padding:.2rem .6rem;border:1px solid var(--line);border-radius:999px;color:var(--mute)}
+.text-link{margin-top:auto;padding-top:.5rem;color:var(--accent);font-weight:500}
+.text-link:hover{text-decoration:underline}
+
+.about{display:grid;gap:3rem;grid-template-columns:1.4fr 1fr}
+@media(max-width:800px){.about{grid-template-columns:1fr}}
+.about p+p{margin-top:1rem}
+.about p{color:var(--mute)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.stats div{border-top:1px solid var(--line);padding-top:.75rem}
+.stats dt{color:var(--mute);font-size:.85rem;order:2}
+.stats dd{font-family:Syncopate,sans-serif;font-weight:700;font-size:1.5rem;color:var(--accent)}
+.stats div{display:flex;flex-direction:column}
+
+.job{display:grid;grid-template-columns:12rem 1fr;gap:1.5rem;padding:1.75rem 0;border-bottom:1px solid var(--line)}
+@media(max-width:700px){.job{grid-template-columns:1fr;gap:.5rem}}
+.job .when{color:var(--mute);font-size:.85rem}
+.job h3{font-size:1.1rem}
+.job .co{color:var(--accent);font-size:.9rem;margin-bottom:.5rem}
+.job ul{padding-left:1.1rem;color:var(--mute);font-size:.95rem}
+.job li{margin-bottom:.3rem}
+details.more{margin-top:1.5rem}
+details.more>summary{cursor:pointer;color:var(--accent);font-weight:500;padding:.5rem 0;list-style:none}
+details.more>summary::after{content:" ↓"}
+details.more[open]>summary::after{content:" ↑"}
+
+.skills{display:grid;gap:1.75rem 2.5rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.skills h3{font-size:.95rem;margin-bottom:.4rem}
+.skills p{color:var(--mute);font-size:.9rem}
+
+.two{display:grid;gap:3rem;grid-template-columns:1fr 1fr}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+.list li{list-style:none;padding:.9rem 0;border-bottom:1px solid var(--line)}
+.list small{display:block;color:var(--mute)}
+.list a:hover{color:var(--accent)}
+.sub{font-size:.8rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:.75rem}
+
+.vol{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+.vol article{border-top:1px solid var(--line);padding-top:1rem}
+.vol h3{font-size:1rem}
+.vol small{color:var(--accent)}
+.vol p{color:var(--mute);font-size:.9rem;margin-top:.4rem}
+
+footer{border-top:1px solid var(--line);background:var(--bg2)}
+.contact{max-width:72rem;margin:0 auto;padding:6rem clamp(1.25rem,4vw,3rem) 3rem}
+.contact h2{font-size:clamp(1.8rem,5vw,3.5rem);margin-bottom:1rem}
+.contact p{color:var(--mute);max-width:34rem}
+.email{display:inline-block;margin:1.5rem 0 .75rem;font-size:clamp(1.1rem,3vw,1.6rem);border-bottom:1px solid var(--accent)}
+.bottom{max-width:72rem;margin:0 auto;padding:1.5rem clamp(1.25rem,4vw,3rem);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line)}
+.bottom a:hover{color:var(--ink)}
+.bottom .s{display:flex;gap:1.25rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="top"></div>
+
+<header>
+  <a class="brand" href="#top" aria-label="Home">PdA</a>
+  <span class="rule" aria-hidden="true"></span>
+  <nav aria-label="Primary navigation">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" style="max-width:none;margin:0" aria-labelledby="hero-name">
+    <div class="hero-inner">
+      <p class="identity">Builder <span>/</span> Mentor <span>/</span> Problem Solver</p>
+      <h1 id="hero-name" class="display"><span>Prince</span><span>de Austria</span></h1>
+      <p class="lead">Senior Software Developer in Calgary, Alberta. I deliver secure, scalable enterprise applications with C#, .NET, SQL Server and Azure, backed by over 17 years of experience.</p>
+      <div class="actions">
+        <a class="btn primary" href="#work">View My Work ↗</a>
+        <a class="btn" href="#contact">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" aria-labelledby="work-heading">
+    <div class="heading">
+      <h2 id="work-heading">Built by me.</h2>
+      <p>A few projects<br>I brought into the world.</p>
+    </div>
+    <div class="projects">
+      <article class="project">
+        <div class="toolbar"><i></i><i></i><i></i><span>YWCA Calgary</span></div>
+        <div class="details">
+          <span class="eyebrow">Power Platform</span>
+          <h3>Change Management Tracker</h3>
+          <p>A centralized solution for planning, approving and tracking organizational and technical changes, with clear visibility and accountability.</p>
+          <p class="outcome">One auditable source of truth for change requests, approvals and outcomes.</p>
+          <ul class="tags"><li>Power Apps</li><li>Power Automate</li><li>SharePoint</li></ul>
+          <a class="text-link" href="https://github.com/princedeaustria/change-management-tracker" target="_blank" rel="noopener noreferrer">View project ↗</a>
+        </div>
+      </article>
+      <article class="project">
+        <div class="toolbar"><i></i><i></i><i></i><span>Exro Technologies</span></div>
+        <div class="details">
+          <span class="eyebrow">Test automation</span>
+          <h3>Gauge Test Automation Framework</h3>
+          <p>Modular C# test automation for .NET WPF applications integrating CodeBeamer REST APIs, Swagger validation and dynamic reporting.</p>
+          <p class="outcome">93% increase in test coverage.</p>
+          <ul class="tags"><li>C#</li><li>.NET WPF</li><li>Gauge</li><li>Swagger</li></ul>
+        </div>
+      </article>
+      <article class="project">
+        <div class="toolbar"><i></i><i></i><i></i><span>Aprimo</span></div>
+        <div class="details">
+          <span class="eyebrow">Enterprise delivery</span>
+          <h3>Enterprise Data Platform Delivery</h3>
+          <p>Full-cycle C#/.NET delivery with SQL Server tuning, SSRS reporting, Azure deployments and improved CI/CD pipelines.</p>
+          <p class="outcome">4+ PB of data supported; 50%+ higher release frequency.</p>
+          <ul class="tags"><li>C#</li><li>SQL Server</li><li>Azure DevOps</li></ul>
+          <a class="text-link" href="https://mo.aprimo.com/" target="_blank" rel="noopener noreferrer">Visit website ↗</a>
+        </div>
+      </article>
+      <article class="project">
+        <div class="toolbar"><i></i><i></i><i></i><span>TELUS Spark Science Centre</span></div>
+        <div class="details">
+          <span class="eyebrow">Volunteer project</span>
+          <h3>Volunteer Desk</h3>
+          <p>A browser-based app for volunteer check-in and check-out, asset tracking and roster management, with CSV import and export. No backend required.</p>
+          <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+          <a class="text-link" href="https://princedeaustria.github.io/volunteerdesk/" target="_blank" rel="noopener noreferrer">Visit website ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-heading">
+    <div class="heading">
+      <h2 id="about-heading">About.</h2>
+      <p>Full lifecycle,<br>from idea to production.</p>
+    </div>
+    <div class="about">
+      <div>
+        <p>Experienced in requirements analysis, system architecture, solution design, integration, testing, deployment and production support.</p>
+        <p>Deep expertise in C#, .NET and API development, with secure cloud solutions on Azure. I also work with Docker, CI/CD, GitHub Actions and Terraform.</p>
+        <p>I have a strong record in test automation, led enterprise delivery supporting more than 4 petabytes of data, and mentored an 8-member engineering team. I'm building financial-sector experience in capital markets, securitization and market risk.</p>
+      </div>
+      <dl class="stats">
+        <div><dt>Years of experience</dt><dd>17+</dd></div>
+        <div><dt>Data supported</dt><dd>4+ PB</dd></div>
+        <div><dt>Engineers mentored</dt><dd>8+</dd></div>
+        <div><dt>Team velocity increase</dt><dd>80%+</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="exp-heading">
+    <div class="heading">
+      <h2 id="exp-heading">Experience.</h2>
+      <p>Roles across Canada<br>and the Philippines.</p>
+    </div>
+
+    <article class="job">
+      <div class="when">Aug 2026 – Present<br>Calgary, AB</div>
+      <div><h3>Data Annotation Specialist, Software Engineering</h3><p class="co">Cohere</p>
+      <ul><li>Evaluate AI-generated code, debugging responses and codebase analyses for errors and reliability risks.</li><li>Assess agent execution trajectories and multi-step engineering workflows, with clear recommendations.</li></ul></div>
+    </article>
+    <article class="job">
+      <div class="when">Jul 2025 – Present<br>Calgary, AB</div>
+      <div><h3>Software Development Project Manager</h3><p class="co">MCK Consulting Canada</p>
+      <ul><li>Manage technical priorities and enhancements across 8 client websites.</li><li>Translate business requirements into practical development priorities.</li></ul></div>
+    </article>
+    <article class="job">
+      <div class="when">Jun 2026 – Aug 2026<br>Calgary, AB</div>
+      <div><h3>Application Developer</h3><p class="co">YWCA Calgary</p>
+      <ul><li>Delivered 5 production-ready solutions across Power Apps, Power Automate, Dataverse, SharePoint and Microsoft 365.</li><li>Reduced manual administrative effort by 55% through workflow automation.</li><li>Built integrations with C#, .NET, TypeScript and SQL Server via Microsoft Graph and REST APIs.</li></ul></div>
+    </article>
+    <article class="job">
+      <div class="when">May 2023 – Nov 2024<br>Calgary, AB</div>
+      <div><h3>Software Developer, C#</h3><p class="co">Exro Technologies</p>
+      <ul><li>Designed Gauge-based automated testing for .NET WPF applications, increasing coverage by 93%.</li><li>Built GitHub Actions CI/CD pipelines, cutting manual release effort by 83%.</li></ul></div>
+    </article>
+    <article class="job">
+      <div class="when">Apr 2013 – Sep 2022<br>Taguig City, Philippines</div>
+      <div><h3>Senior Software Developer</h3><p class="co">Aprimo</p>
+      <ul><li>Led C#/.NET enterprise development supporting more than 4 petabytes of data.</li><li>Raised release frequency by 50%+ with PowerShell and Azure DevOps pipelines.</li><li>Mentored an 8-member team, increasing velocity by more than 80%.</li></ul></div>
+    </article>
+
+    <details class="more">
+      <summary>Show earlier career</summary>
+      <article class="job">
+        <div class="when">Jul 2025 – Sep 2026<br>Calgary, AB</div>
+        <div><h3>Machine Learning Annotator</h3><p class="co">Invisible Technologies</p>
+        <ul><li>Tested and validated AI model outputs for accuracy, bias and regulatory alignment.</li></ul></div>
+      </article>
+      <article class="job">
+        <div class="when">Jan 2023 – Mar 2023<br>Calgary, AB</div>
+        <div><h3>Software Developer</h3><p class="co">Arcurve</p>
+        <ul><li>Full stack delivery in C#/.NET, JavaScript and SQL; cut issue resolution time by 50%+.</li></ul></div>
+      </article>
+      <article class="job">
+        <div class="when">Aug 2011 – Feb 2013<br>Makati City, Philippines</div>
+        <div><h3>Application Development and Support Manager</h3><p class="co">Select Bytes</p>
+        <ul><li>Led a 10-member cross-functional team across engineering, infrastructure and security.</li></ul></div>
+      </article>
+      <article class="job">
+        <div class="when">Nov 2010 – Jul 2011<br>Makati City, Philippines</div>
+        <div><h3>Senior Software Developer</h3><p class="co">MRM Worldwide</p>
+        <ul><li>Built and deployed full-stack web features for multiple client campaigns.</li></ul></div>
+      </article>
+      <article class="job">
+        <div class="when">Mar 2009 – Jun 2010<br>Makati City, Philippines</div>
+        <div><h3>Senior Software Developer</h3><p class="co">Global One</p>
+        <ul><li>Led Salesforce and Force.com R&amp;D; supported pre-sales for a 30%+ improvement in win rates.</li></ul></div>
+      </article>
+      <article class="job">
+        <div class="when">Apr 2004 – Feb 2009<br>Ortigas City, Philippines</div>
+        <div><h3>Senior Software Developer</h3><p class="co">Emerson Process Management</p>
+        <ul><li>Delivered software across 5 major product releases, including the Guardian customer support platform.</li></ul></div>
+      </article>
+    </details>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-heading">
+    <div class="heading">
+      <h2 id="skills-heading">Skills.</h2>
+      <p>The tools I reach for.</p>
+    </div>
+    <div class="skills">
+      <div><h3>Software Engineering</h3><p>C#, .NET, ASP.NET, full-stack development, enterprise applications</p></div>
+      <div><h3>Architecture &amp; Integration</h3><p>Solution architecture, REST APIs, Microsoft Graph, JSON, XML, Swagger</p></div>
+      <div><h3>Web &amp; UI</h3><p>HTML5, CSS, JavaScript, TypeScript, Angular, Tailwind</p></div>
+      <div><h3>Data &amp; Analytics</h3><p>SQL Server, T-SQL, SSRS, SSIS, Entity Framework, data modeling</p></div>
+      <div><h3>Cloud &amp; DevOps</h3><p>Azure, Docker, Kubernetes, GitHub Actions, Azure DevOps, PowerShell</p></div>
+      <div><h3>AI &amp; Automation</h3><p>Power Apps, Power Automate, Dataverse, SharePoint, AI output evaluation</p></div>
+      <div><h3>Testing &amp; Security</h3><p>Gauge, Selenium, unit and end-to-end testing, secure coding, code reviews</p></div>
+      <div><h3>Delivery &amp; Leadership</h3><p>Agile, Scrum, JIRA, mentoring, estimation, risk management</p></div>
+    </div>
+  </section>
+
+  <section id="education" aria-labelledby="edu-heading">
+    <div class="heading">
+      <h2 id="edu-heading">Learning.</h2>
+      <p>Degrees and credentials.</p>
+    </div>
+    <div class="two">
+      <div>
+        <h3 class="sub">Education</h3>
+        <ul class="list">
+          <li>Information Technology Fundamentals Certificate<small>SAIT · 2026</small></li>
+          <li>MSc in Computer Science<small>Mapúa University · 2007</small></li>
+          <li>BS in Electronics and Communications Engineering<small>Adamson University · 2003 · Cum Laude</small></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="sub">Recent certifications</h3>
+        <ul class="list">
+          <li><a href="https://www.coursera.org/account/accomplishments/specialization/DW9RC1JLPEF0" target="_blank" rel="noopener noreferrer">Data Visualization with Tableau Specialization ↗</a><small>Dec 2026</small></li>
+          <li><a href="https://www.coursera.org/account/accomplishments/specialization/HSAAQXULAMH2" target="_blank" rel="noopener noreferrer">Google AI Professional Certificate ↗</a><small>Dec 2026</small></li>
+          <li><a href="https://www.coursera.org/account/accomplishments/professional-cert/certificate/4FVWP4SXCKA4" target="_blank" rel="noopener noreferrer">Google Business Intelligence Professional Certificate ↗</a><small>Nov 2026</small></li>
+          <li><a href="https://www.coursera.org/account/accomplishments/specialization/FXKF1Q49WQVT" target="_blank" rel="noopener noreferrer">IBM Data Analyst Professional Certificate ↗</a><small>Oct 2026</small></li>
+          <li><a href="https://learn.microsoft.com/en-us/users/princedeaustria/credentials/97be2266dedc0838" target="_blank" rel="noopener noreferrer">Microsoft Certified: Power Platform Fundamentals ↗</a><small>Oct 2026</small></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="volunteering" aria-labelledby="vol-heading">
+    <div class="heading">
+      <h2 id="vol-heading">Beyond work.</h2>
+      <p>Giving back<br>in Calgary.</p>
+    </div>
+    <div class="vol">
+      <article><small>Science and Technology</small><h3>Team Leader, TELUS Spark Science Centre</h3><p>Supporting staff, running activities and guiding visitors and volunteers.</p></article>
+      <article><small>Children</small><h3>Outreach/Youth Program Volunteer, YMCA Calgary</h3><p>Helping deliver youth programs and events.</p></article>
+      <article><small>Social Services</small><h3>Client Experience Volunteer, Calgary Food Bank</h3><p>Stocking shelves, assisting clients and mentoring new volunteers.</p></article>
+      <article><small>Science and Technology</small><h3>Tech Mentor, Calgary Public Library</h3><p>Helping seniors, job seekers and newcomers build digital skills.</p></article>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="contact">
+    <span class="eyebrow">Get in touch</span>
+    <h2>Let's connect.</h2>
+    <p>Open to senior software development opportunities and collaboration. Based in Calgary, Alberta, Canada.</p>
+    <a class="email" href="mailto:prince.deaustria@gmail.com">prince.deaustria@gmail.com</a>
+    <p>Or find me on <a href="https://www.linkedin.com/in/princedeaustria" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">LinkedIn</a>.</p>
+  </div>
+  <div class="bottom">
+    <span>&copy; 2026 Prince Cromwell de Austria</span>
+    <div class="s">
+      <a href="https://www.linkedin.com/in/princedeaustria" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      <a href="https://github.com/princedeaustria" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+</body>
+</html>
